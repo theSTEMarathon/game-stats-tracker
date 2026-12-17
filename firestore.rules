@@ -1,0 +1,84 @@
+rules_version = '2';
+
+// Rules for the Game Stats Tracker friends feature.
+// Paste all of this into Firebase: Firestore Database, Rules, then Publish.
+//
+// Who can see what:
+// - profiles: username and profile picture. Anyone signed in (needed to find friends).
+// - cards: socials and stats. Only you and your friends.
+// - requests: a friend request. Only the two people in it.
+// - profiles/{you}/friends: your friends list. Only you.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function me() { return request.auth.uid; }
+    function doc(p) { return path('/databases/' + database + '/documents/' + p); }
+    function friendOf(uid) { return exists(doc("profiles/" + uid + "/friends/" + me())); }
+
+    function validName(name) { return name is string && name.matches('^[A-Za-z0-9_]{3,20}$'); }
+    function validAvatar(a) {
+      return a is map && (
+        (a.keys().hasOnly(['kind', 'id']) && a.kind == 'preset' && a.id is string && a.id.size() <= 20) ||
+        (a.keys().hasOnly(['kind', 'data']) && a.kind == 'upload' && a.data is string && a.data.size() < 150000
+          && a.data.matches('^data:image/(webp|jpeg|png);base64,[A-Za-z0-9+/=]+$'))
+      );
+    }
+    function shortText(v) { return v is string && v.size() <= 100; }
+    function validSocials(s) {
+      return s is map && s.keys().hasOnly(['steam', 'xbox', 'playstation', 'discord'])
+        && (!('steam' in s) || shortText(s.steam)) && (!('xbox' in s) || shortText(s.xbox))
+        && (!('playstation' in s) || shortText(s.playstation)) && (!('discord' in s) || shortText(s.discord));
+    }
+    function validStats(s) {
+      return s is map && s.keys().hasOnly(['games', 'total']) && s.games is list && s.games.size() <= 50 && s.total is map;
+    }
+
+    // One document per username, so two people can't take the same one.
+    match /usernames/{name} {
+      allow read: if signedIn();
+      allow create: if signedIn() && request.resource.data.keys().hasOnly(['uid'])
+        && request.resource.data.uid == me()
+        && getAfter(doc("profiles/" + me())).data.usernameLower == name;
+      allow delete: if signedIn() && resource.data.uid == me()
+        && getAfter(doc("profiles/" + me())).data.usernameLower != name;
+    }
+
+    match /profiles/{uid} {
+      allow read: if signedIn();
+      allow create, update: if signedIn() && uid == me()
+        && request.resource.data.keys().hasOnly(['username', 'usernameLower', 'avatar', 'created'])
+        && validName(request.resource.data.username)
+        && request.resource.data.usernameLower == request.resource.data.username.lower()
+        && validAvatar(request.resource.data.avatar)
+        && getAfter(doc("usernames/" + request.resource.data.usernameLower)).data.uid == me();
+
+      // Friends are added by accepting a request, and either friend can end it.
+      match /friends/{friend} {
+        allow read: if signedIn() && uid == me();
+        allow create, update: if signedIn() && request.resource.data.keys().hasOnly(['since']) && (
+          (uid == me() && exists(doc("requests/" + friend + "_" + uid))) ||
+          (friend == me() && exists(doc("requests/" + uid + "_" + friend))));
+        allow delete: if signedIn() && (uid == me() || friend == me());
+      }
+    }
+
+    match /cards/{uid} {
+      allow read: if signedIn() && (uid == me() || friendOf(uid));
+      allow create, update: if signedIn() && uid == me()
+        && request.resource.data.keys().hasOnly(['socials', 'stats', 'updated'])
+        && (!('socials' in request.resource.data) || validSocials(request.resource.data.socials))
+        && (!('stats' in request.resource.data) || validStats(request.resource.data.stats));
+    }
+
+    match /requests/{id} {
+      allow read: if signedIn() && (resource.data.from == me() || resource.data.to == me());
+      allow create: if signedIn() && request.resource.data.keys().hasOnly(['from', 'to', 'created'])
+        && request.resource.data.from == me()
+        && request.resource.data.to is string && request.resource.data.to != me()
+        && id == me() + "_" + request.resource.data.to
+        && exists(doc("profiles/" + request.resource.data.to))
+        && !exists(doc("profiles/" + me() + "/friends/" + request.resource.data.to));
+      allow delete: if signedIn() && (resource.data.from == me() || resource.data.to == me());
+    }
+  }
+}

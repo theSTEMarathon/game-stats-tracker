@@ -1,0 +1,2374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Stats Tracker</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+  /* Cyberpunk look in the recap's colours: flat fills, cut corners, no glow. */
+  :root {
+    color-scheme: dark;
+    --bg: #0d1424;
+    --panel: #151f38;
+    --panel-hover: #1b2846;
+    --raised: #22325a;
+    --raised-hover: #2c3f6e;
+    --well: #090e1a;
+    --line: #2b3b60;
+    --text: #eef2f8;
+    --muted: #8f9db3;
+    --kills: #22d3ee;
+    --deaths: #f43f5e;
+    --accent: #a3e635;
+    --accent-ink: #0d1424;
+    --danger-text: #ff7088;
+    --cut: 14px;
+    --body: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", sans-serif;
+    --poster: Anybody, "Arial Black", system-ui, sans-serif;
+    --score: Anybody, Bahnschrift, "DIN Condensed", "Roboto Condensed", "Arial Narrow", sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { cursor: var(--cursor, auto); }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 var(--body); }
+  h1, h2, h3, p { margin: 0; }
+  button, input, select { font: inherit; color: inherit; }
+  a[href], button, select, label:has(> input[type="radio"]), input[type="color"] { cursor: var(--cursor-hand, pointer); }
+  input { caret-color: var(--caret, auto); }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+  /* Corners cut off at top right and bottom left */
+  .log, .empty, .game, .promo, .chart, .warning, #dialog, .toast, .btn, .swatch {
+    clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut)));
+  }
+  .btn, .swatch, .toast { --cut: 9px; }
+  .btn:focus-visible, .game:focus-visible, .swatch:has(input:focus-visible), .field input:focus-visible, .field select:focus-visible, .promo select:focus-visible, .sum input:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+  .btn-main:focus-visible, .btn-danger-fill:focus-visible { outline-color: var(--accent-ink); }
+
+  .page { max-width: 1040px; margin: 0 auto; padding: 20px 20px 96px; }
+  .score { font-family: var(--score); font-stretch: 72%; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1; }
+  .muted { color: var(--muted); }
+
+  /* Section labels, like a HUD */
+  .label, .field > span, .sum label, .sum .result > span, .totals dt, th, .game .kd small {
+    font: 700 .75rem/1.3 var(--body); text-transform: uppercase; letter-spacing: .12em; color: var(--muted);
+  }
+  .log h2, .section-head h2, .section-head h3, .block > h3, .empty h2, #dialog h2 { font: 800 1.25rem/1.15 var(--poster); font-stretch: 112%; text-transform: uppercase; }
+  .log h2::before, .section-head h2::before, .section-head h3::before, .block > h3::before { content: "// "; content: "// " / ""; color: var(--accent); }
+
+  /* Header */
+  .top { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+  .top::after { content: ""; position: absolute; left: 0; bottom: -2px; width: 96px; height: 3px; background: var(--accent); }
+  .top h1 { font: 800 1.125rem/1.1 var(--poster); font-stretch: 125%; text-transform: uppercase; }
+  .top a { color: inherit; text-decoration: none; }
+  .top-actions { display: flex; gap: 8px; }
+  .warning { background: #3a1428; border-left: 4px solid var(--deaths); padding: 12px 16px; margin-bottom: 20px; }
+
+  /* Buttons and fields */
+  .btn { border: 0; background: var(--raised); border-radius: 0; padding: 10px 18px; min-height: 44px; font-weight: 800; font-size: .875rem; text-transform: uppercase; letter-spacing: .08em; cursor: var(--cursor-hand, pointer); white-space: nowrap; }
+  .btn:hover { background: var(--raised-hover); }
+  .btn-main { background: var(--accent); color: var(--accent-ink); }
+  .btn-main:hover { background: #bdf25e; }
+  .btn-danger { color: var(--danger-text); }
+  .btn-danger-fill { background: var(--deaths); color: var(--accent-ink); }
+  .btn-danger-fill:hover { background: #ff6680; }
+  .btn-icon { width: 44px; padding: 0; display: grid; place-items: center; }
+  .btn-icon svg { width: 22px; height: 22px; }
+
+  .field { display: block; min-width: 0; }
+  .field > span { display: block; margin-bottom: 6px; }
+  .field input, .field select, .promo select { width: 100%; min-height: 44px; padding: 8px 12px; background: var(--well); border: 0; border-bottom: 2px solid var(--line); border-radius: 0; clip-path: polygon(0 0, calc(100% - 9px) 0, 100% 9px, 100% 100%, 0 100%); }
+  .field input:focus, .field select:focus, .promo select:focus { border-bottom-color: var(--accent); }
+  .error { color: var(--danger-text); font-size: .9375rem; font-weight: 600; }
+  .error:empty { display: none; }
+
+  /* Log a session: the form is the sum itself, kills ÷ deaths = K/D */
+  .log { background: var(--panel); padding: 24px; margin-bottom: 36px; display: grid; gap: 20px 40px; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+  .log h2 { grid-column: 1 / -1; }
+  .sum { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1.15fr); gap: 0 14px; align-items: end; }
+  .sum label, .sum .result > span { display: block; text-align: center; margin-bottom: 8px; }
+  .sum input, .sum output { display: block; width: 100%; height: 112px; text-align: center; font-size: 4.5rem; }
+  .sum input { background: var(--well); border: 0; border-bottom: 5px solid; border-radius: 0; padding: 0 4px; appearance: textfield; -moz-appearance: textfield; clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%); }
+  .sum input::-webkit-inner-spin-button, .sum input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+  .sum input::placeholder { color: #4c5f8a; opacity: 1; }
+  #logKills { border-color: var(--kills); }
+  #logDeaths { border-color: var(--deaths); }
+  .sum output { line-height: 112px; white-space: nowrap; color: var(--accent); }
+  .sum .long { font-size: 3rem; }
+  .sum .op { font-size: 2.25rem; color: var(--muted); height: 112px; line-height: 112px; }
+  .log .bar { grid-column: 1; align-self: start; }
+  .details { grid-column: 2; grid-row: 2 / span 2; display: grid; gap: 14px; align-content: start; }
+  .log .submit { grid-column: 1 / -1; display: flex; align-items: center; justify-content: flex-end; gap: 16px; flex-wrap: wrap; }
+  .log .submit .btn { min-width: 180px; }
+
+  /* Kills against deaths. The notch marks a K/D of 1.00 */
+  .bar { position: relative; height: 10px; display: flex; gap: 3px; }
+  .bar i { display: block; height: 100%; transform: skewX(-24deg); transition: flex-grow .25s ease-out; flex: 1 1 0; min-width: 0; background: var(--raised); }
+  .bar.on i:first-child { background: var(--kills); }
+  .bar.on i:nth-child(2) { background: var(--deaths); }
+  .bar::after { content: ""; position: absolute; left: calc(50% - 1px); top: -4px; bottom: -4px; width: 2px; background: var(--text); }
+
+  /* Game cards */
+  .section-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin-bottom: 14px; }
+  .section-head > span { font-weight: 600; }
+  .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 14px; }
+  .game { display: grid; grid-template-columns: 1fr auto; gap: 12px 16px; align-items: end; padding: 18px 18px 18px 20px; background: var(--panel); box-shadow: inset 3px 0 var(--kills); color: inherit; text-decoration: none; }
+  .game:hover { background: var(--panel-hover); }
+  .game h3 { font: 800 1.125rem/1.2 var(--poster); font-stretch: 108%; text-transform: uppercase; overflow-wrap: anywhere; align-self: start; }
+  .game .kd { font-size: 3rem; text-align: right; }
+  .game .kd small { display: block; margin-top: 4px; }
+  .game .bar, .game .facts { grid-column: 1 / -1; }
+  .facts { display: flex; justify-content: space-between; gap: 12px; color: var(--muted); font-size: .9375rem; }
+  .facts b { color: var(--text); font-weight: 700; }
+
+  .empty { background: var(--panel); padding: 40px 24px; }
+  .empty h2 { font-size: 1.5rem; margin-bottom: 8px; }
+  .empty form { display: flex; gap: 12px; align-items: end; flex-wrap: wrap; margin-top: 20px; max-width: 520px; }
+  .empty .field { flex: 1 1 220px; }
+  .empty .error { flex-basis: 100%; }
+
+  /* One game */
+  .back { display: inline-block; color: var(--kills); padding: 6px 0; margin-bottom: 6px; font-size: .8125rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; text-decoration: none; }
+  .back::before { content: "‹ "; content: "‹ " / ""; }
+  .back:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .game-head { display: flex; justify-content: space-between; align-items: start; gap: 12px 20px; flex-wrap: wrap; margin-bottom: 22px; }
+  .game-head h2 { font: 800 2.25rem/1.05 var(--poster); font-stretch: 112%; text-transform: uppercase; text-shadow: -2px 0 var(--kills), 2px 0 var(--deaths); overflow-wrap: anywhere; min-width: 0; }
+  .game-head h2:focus { outline: none; }
+  .game-head div { display: flex; gap: 8px; }
+  .totals { display: flex; flex-wrap: wrap; gap: 14px 40px; margin-bottom: 18px; }
+  .totals > div { border-left: 3px solid var(--accent); padding-left: 12px; }
+  .totals dd { margin: 6px 0 0; font-size: 2.5rem; }
+  .totals-bar { margin-bottom: 8px; }
+  .block { margin-top: 36px; }
+  .block > h3 { margin-bottom: 12px; }
+
+  .chart { position: relative; background: var(--panel); padding: 16px 12px 10px; }
+  .chart svg { display: block; width: 100%; touch-action: pan-y; }
+  .chart text { fill: var(--muted); font: 13px var(--body); font-variant-numeric: tabular-nums; }
+  .chart-note { font-size: .875rem; margin-top: 8px; }
+  .tip { position: absolute; top: 12px; pointer-events: none; background: var(--well); border: 1px solid var(--line); border-left: 3px solid var(--accent); padding: 8px 12px; font-size: .875rem; line-height: 1.4; white-space: nowrap; }
+  .tip b { display: block; font: 800 1.25rem/1.2 var(--score); font-stretch: 72%; }
+
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: right; padding: 0 12px 8px; }
+  td { text-align: right; padding: 10px 12px; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; vertical-align: top; line-height: 30px; }
+  th:first-child, td:first-child { text-align: left; padding-left: 0; width: 100%; }
+  th:last-child, td:last-child { padding-right: 0; }
+  td .note { color: var(--muted); font-size: .9375rem; line-height: 1.45; overflow-wrap: anywhere; max-width: 60ch; }
+  td .score { font-size: 1.625rem; line-height: 30px; color: var(--accent); }
+  td:first-child > span { white-space: nowrap; }
+  .row-actions { display: flex; gap: 4px; justify-content: flex-end; }
+  .row-actions button { border: 0; background: none; padding: 0 8px; min-height: 30px; border-radius: 0; cursor: var(--cursor-hand, pointer); text-decoration: underline; text-underline-offset: 3px; color: var(--muted); font-size: .8125rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+  .row-actions button:hover { color: var(--text); }
+
+  dialog { width: min(440px, calc(100vw - 32px)); background: var(--panel); color: var(--text); border: 0; border-radius: 0; padding: 24px; }
+  #dialog { box-shadow: inset 0 3px var(--accent); padding-top: 27px; }
+  dialog::backdrop { background: rgb(4 7 14 / .8); }
+  dialog h2 { margin-bottom: 14px; overflow-wrap: anywhere; }
+  dialog form { display: grid; gap: 14px; }
+  dialog .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  dialog .actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 6px; }
+
+  /* Picking the cursor colour */
+  .swatches { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .swatch { position: relative; display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 8px 12px; background: var(--raised); font-size: .8125rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
+  .swatch:hover { background: var(--raised-hover); }
+  .swatch input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: inherit; }
+  .swatch i { width: 18px; height: 18px; flex: none; background: var(--c); clip-path: polygon(0 0, 100% 0, 100% 65%, 65% 100%, 0 100%); }
+  .swatch:has(input:checked) { background: var(--text); color: var(--bg); }
+  .field input[type="color"] { padding: 4px; height: 48px; }
+  .cursor-preview { display: flex; align-items: center; gap: 18px; padding: 14px 16px; background: var(--well); }
+  .cursor-preview img { width: 48px; height: 48px; display: block; }
+  .cursor-preview p { color: var(--muted); font-size: .875rem; line-height: 1.4; }
+
+  .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); width: max-content; max-width: calc(100vw - 32px); background: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: .875rem; text-transform: uppercase; letter-spacing: .06em; padding: 13px 20px; overflow-wrap: anywhere; }
+  .toast:empty { display: none; }
+
+  /* Logo */
+  .top h1 a { display: flex; align-items: center; gap: 12px; }
+  .top img { width: 40px; height: 40px; display: block; }
+
+  /* Year recap: the banner on the home screen */
+  .promo { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: space-between; gap: 18px 24px; flex-wrap: wrap; background: var(--panel); box-shadow: inset 3px 0 var(--accent); padding: 24px 24px 24px 27px; margin-bottom: 36px; }
+  .promo h2 { font: 800 2.5rem/1 var(--poster); font-stretch: 130%; text-transform: uppercase; margin-bottom: 8px; }
+  .promo svg { position: absolute; width: 260px; height: 260px; right: 255px; top: 50%; margin-top: -130px; }
+  .promo > div { position: relative; }
+  .promo-actions { display: flex; gap: 10px; }
+
+  /* Friends */
+  a.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; color: var(--text); }
+  .btn[aria-current="page"] { box-shadow: inset 0 -3px var(--accent); }
+  .btn:disabled { opacity: .6; cursor: progress; }
+  .badge { min-width: 20px; height: 20px; padding: 0 6px; display: inline-grid; place-items: center; background: var(--deaths); color: var(--accent-ink); font-size: .75rem; letter-spacing: 0; }
+  .empty-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  .avatar { width: 44px; height: 44px; flex: none; display: block; object-fit: cover; background: var(--raised); clip-path: polygon(0 0, 80% 0, 100% 20%, 100% 100%, 20% 100%, 0 80%); }
+  .avatar.big { width: 104px; height: 104px; }
+  .profile-card { display: flex; align-items: center; gap: 16px 22px; flex-wrap: wrap; background: var(--panel); box-shadow: inset 3px 0 var(--accent); padding: 20px 20px 20px 23px; margin-bottom: 8px; }
+  .profile-card > div:not(.actions) { flex: 1 1 220px; min-width: 0; }
+  .profile-card h2, .player-head h2 { font: 800 2rem/1.05 var(--poster); font-stretch: 112%; text-transform: uppercase; overflow-wrap: anywhere; }
+  .profile-card h2:focus, .player-head h2:focus { outline: none; }
+  .profile-card .label { display: block; margin-bottom: 4px; }
+  .profile-card .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .socials { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .social { --cut: 7px; display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 6px 12px; border: 0; background: var(--raised); color: var(--text); font-size: .875rem; font-weight: 600; text-decoration: none; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut))); }
+  .social:hover { background: var(--raised-hover); }
+  .social:focus-visible { outline-offset: -3px; }
+  .social b { font: 800 .6875rem/1 var(--body); text-transform: uppercase; letter-spacing: .1em; color: var(--c); }
+  .social span { overflow-wrap: anywhere; }
+  .socials-note { font-size: .875rem; margin-top: 10px; }
+
+  .board-tools { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
+  .board-tools .field { flex: 1 1 200px; max-width: 300px; }
+  .board { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .board li { --cut: 10px; display: grid; grid-template-columns: 40px 44px minmax(0, 1fr) auto; align-items: center; gap: 6px 14px; padding: 12px 18px 14px 14px; background: var(--panel); clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut))); }
+  .board li.me { box-shadow: inset 3px 0 var(--accent); }
+  .board .place { font: 800 1.75rem/1 var(--score); font-stretch: 72%; color: var(--muted); text-align: center; }
+  .board li:first-child .place { color: var(--accent); }
+  .board .who { min-width: 0; }
+  .board .who b { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 700; }
+  .board .who small { display: flex; gap: 8px; align-items: center; }
+  .board .value { font-size: 2.125rem; }
+  .board i { grid-column: 3 / -1; height: 6px; background: var(--kills); transform: skewX(-24deg); transform-origin: 0 50%; min-width: 6px; }
+  .board li:first-child i { background: var(--accent); }
+  .chip { display: inline-block; padding: 2px 6px; background: var(--accent); color: var(--accent-ink); font: 800 .625rem/1.3 var(--body); letter-spacing: .1em; text-transform: uppercase; }
+  .hint { font-size: .875rem; margin-top: 12px; }
+
+  .people { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 10px; }
+  .person, .request { --cut: 10px; display: flex; align-items: center; gap: 14px; padding: 12px 14px; background: var(--panel); color: inherit; text-decoration: none; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut))); }
+  .person:hover { background: var(--panel-hover); }
+  .person:focus-visible { outline-offset: -3px; }
+  .person > span, .request > span { flex: 1; min-width: 0; }
+  .person b, .request b { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 700; }
+  .person small, .request small { color: var(--muted); font-size: .875rem; }
+  .requests { display: grid; gap: 8px; }
+  .request { flex-wrap: wrap; }
+  .request .actions { display: flex; gap: 8px; }
+  .request .btn { min-height: 40px; padding: 8px 14px; }
+
+  .player-head { display: flex; align-items: center; gap: 16px 22px; flex-wrap: wrap; margin-bottom: 8px; }
+  .player-head > div { flex: 1 1 220px; min-width: 0; }
+  .compare td, .compare th { text-align: right; }
+  .compare th:first-child, .compare td:first-child { text-align: left; }
+  .compare td { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .compare th[scope="row"] { font: 600 1rem/30px var(--body); text-transform: none; letter-spacing: normal; color: var(--text); padding: 10px 12px 10px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+  .compare .win { color: var(--accent); font-weight: 800; }
+  .compare .win::after { content: " ▲"; content: " ▲" / ""; font-size: .75em; }
+  .compare th:not(:first-child) { max-width: 10em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+  /* The profile form */
+  #dialog.wide { width: min(580px, calc(100vw - 32px)); }
+  .avatars { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
+  .avatars legend, .socials-form legend { margin-bottom: 8px; padding: 0; }
+  .avatar-pick { position: relative; display: block; }
+  .avatar-pick input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: inherit; }
+  .avatar-pick span { display: block; padding: 3px; clip-path: polygon(0 0, 80% 0, 100% 20%, 100% 100%, 20% 100%, 0 80%); }
+  .avatar-pick img { width: 100%; height: auto; aspect-ratio: 1; display: block; object-fit: cover; clip-path: polygon(0 0, 80% 0, 100% 20%, 100% 100%, 20% 100%, 0 80%); }
+  .avatar-pick:has(input:checked) span { background: var(--accent); }
+  .avatar-pick:has(input:focus-visible) { outline: 3px solid var(--text); outline-offset: 1px; }
+  .upload { justify-self: start; }
+  .upload:has(input:focus-visible) { outline: 3px solid var(--accent); outline-offset: -3px; }
+  .socials-form { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .socials-form legend { grid-column: 1 / -1; }
+  .form-note { font-size: .875rem; color: var(--muted); }
+
+  /* The recap keeps its own buttons */
+  .recap-actions .btn { clip-path: none; background: transparent; border-radius: 6px; padding: 9px 16px; font-size: 1rem; font-weight: 600; text-transform: none; letter-spacing: normal; }
+
+  /* Year recap: the full-screen story */
+  #recap { --ink: #fff; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; border-radius: 0; background: #0d1424; color: var(--ink); overflow: hidden; user-select: none; -webkit-user-select: none; }
+  html.locked { overflow: hidden; }
+  #recap :focus-visible { outline-color: var(--ink); outline-offset: -4px; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+  .slide { position: absolute; inset: 0; overflow: hidden; color: var(--slide-ink); background: var(--slide-bg); animation: aperture .65s cubic-bezier(.6, 0, .2, 1) both; }
+  .slide:first-child:last-child { animation: none; }
+  .slide .col { position: absolute; top: 76px; bottom: 44px; left: 50%; transform: translateX(-50%); transform-origin: 50% 0; width: clamp(264px, 58vh, min(88vw, 640px)); container-type: inline-size; display: flex; flex-direction: column; justify-content: center; }
+  .slide .inner { display: grid; gap: 4cqw; justify-items: start; }
+  .slide p { font: 600 clamp(1.0625rem, 5.2cqw, 1.75rem)/1.3 var(--body); text-wrap: balance; overflow-wrap: anywhere; }
+  .slide .fit { display: block; width: max-content; font: 800 10px/.92 var(--poster); white-space: nowrap; transform-origin: 0 50%; animation: stretch .8s cubic-bezier(.16, 1, .3, 1) both; animation-delay: var(--d, .35s); }
+  .slide .fit.comma { padding-bottom: .14em; }
+  .slide .late { animation: wipe .6s cubic-bezier(.3, 0, .2, 1) both; animation-delay: var(--d, .9s); }
+  .slide .rings { position: absolute; left: 50%; top: 50%; width: 150vmax; height: 150vmax; margin: -75vmax 0 0 -75vmax; }
+  .slide .rings g { transform-origin: 0 0; animation: spin 60s linear infinite; }
+  .slide .rings g + g { animation-direction: reverse; animation-duration: 45s; }
+  .slide canvas { display: block; }
+
+  .intro .inner { justify-items: center; text-align: center; }
+  .intro img { width: 46cqw; animation: lock 1s cubic-bezier(.2, 1.2, .3, 1) both; }
+  .crowd canvas { position: absolute; left: 0; top: 0; }
+  .crowd .col { justify-content: space-between; }
+  .crowd .key { display: flex; flex-wrap: wrap; gap: 6px 18px; font: 600 clamp(.9375rem, 3.8cqw, 1.125rem)/1.35 var(--body); list-style: none; margin: 0; padding: 0; }
+  .crowd .key li { display: flex; align-items: center; gap: 8px; overflow-wrap: anywhere; min-width: 0; }
+  .crowd .key i { width: 12px; height: 12px; border-radius: 50%; flex: none; }
+  .ball { position: absolute; left: 50%; top: 50%; width: 150vmax; height: 150vmax; margin: -75vmax 0 0 -75vmax; border-radius: 50%; background: #f43f5e; animation: lock .9s cubic-bezier(.2, 1, .3, 1) both; }
+  .name { width: 100%; display: grid; gap: 1.5cqw; justify-items: start; }
+  .rank { grid-template-columns: minmax(0, 1fr); list-style: none; margin: 4cqw 0 0; padding: 0; width: 100%; display: grid; gap: 3.4cqw; font: 600 clamp(1rem, 4.4cqw, 1.375rem)/1.25 var(--body); }
+  .rank span { display: flex; justify-content: space-between; gap: 16px; }
+  .rank span b:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .rank i { display: block; height: 2.6cqw; min-width: 2.6cqw; border-radius: 99px; background: var(--slide-ink); margin-top: 1.4cqw; transform-origin: 0 50%; animation: grow-x .8s cubic-bezier(.16, 1, .3, 1) both; animation-delay: var(--d); }
+  .months { width: 100%; height: min(38vh, 80cqw); display: grid; grid-template-columns: repeat(12, 1fr); gap: 1.6cqw; font: 600 clamp(.875rem, 3.8cqw, 1.125rem)/1 var(--body); }
+  .months div { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 8px; min-width: 0; }
+  .months i { display: block; width: 100%; border-radius: 99px; background: #0d142459; transform-origin: 50% 100%; animation: grow-y .8s cubic-bezier(.16, 1, .3, 1) both; animation-delay: var(--d); }
+  .months .top-month i { background: var(--slide-ink); }
+  .best .inner { justify-items: center; text-align: center; }
+  .sight { position: relative; width: min(100cqw, 52vh); aspect-ratio: 1; display: grid; place-items: center; }
+  .sight svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; animation: lock 1s cubic-bezier(.2, 1.1, .3, 1) both; }
+  .sight div { width: 56%; display: grid; justify-items: center; }
+  .sight .fit { transform-origin: 50% 50%; }
+  .split { position: absolute; inset: 0; background: #f43f5e; }
+  .split i { position: absolute; inset: 0; background: #22d3ee; transform-origin: 50% 0; }
+  .versus .col { justify-content: space-between; }
+  .versus .inner { gap: 1cqw; }
+  .finale .inner { justify-items: center; }
+  .finale .col { bottom: 104px; }
+  .finale canvas { width: auto; height: auto; max-width: 100%; max-height: calc(100vh - 190px); max-height: calc(100dvh - 190px); border-radius: 18px; animation: lock .8s cubic-bezier(.2, 1, .3, 1) both; }
+
+  .recap-nav { position: absolute; top: 0; bottom: 0; border: 0; padding: 0; background: none; cursor: var(--cursor-hand, pointer); touch-action: manipulation; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+  #recapBack { left: 0; width: 32%; }
+  #recapNext { right: 0; width: 68%; }
+  /* Arrows appear for a mouse or keyboard, and stay out of the way on touch. */
+  #recap .recap-nav:focus-visible { outline: none; }
+  .recap-nav svg { position: absolute; top: 50%; width: 44px; height: 44px; margin-top: -22px; padding: 11px; border-radius: 50%; background: #0d1424; stroke: #fff; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; fill: none; opacity: 0; transition: opacity .15s; }
+  #recap.first #recapBack svg, #recap.last #recapNext svg { display: none; }
+  #recapBack svg { left: 16px; }
+  #recapNext svg { right: 16px; }
+  .recap-nav:focus-visible svg { opacity: 1; outline: 3px solid #fff; }
+  @media (hover: hover) and (min-width: 761px) { .recap-nav:hover svg { opacity: 1; } }
+  .recap-top { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: min(100vw, 720px); padding: 12px 14px 0; pointer-events: none; }
+  .recap-ticks { display: flex; gap: 5px; }
+  .recap-ticks i { flex: 1; height: 4px; border-radius: 4px; overflow: hidden; background: color-mix(in srgb, var(--ink) 30%, transparent); }
+  .recap-ticks b { display: block; height: 100%; border-radius: 4px; background: var(--ink); transform: scaleX(0); transform-origin: 0 50%; }
+  .recap-tools { display: flex; justify-content: flex-end; gap: 4px; margin-top: 4px; }
+  .recap-tools button { pointer-events: auto; width: 44px; height: 44px; border: 0; border-radius: 50%; background: none; cursor: var(--cursor-hand, pointer); display: grid; place-items: center; }
+  .recap-tools svg { width: 22px; height: 22px; stroke: currentColor; stroke-width: 3; stroke-linecap: round; fill: none; }
+  .recap-actions { position: absolute; left: 0; right: 0; bottom: max(28px, env(safe-area-inset-bottom)); display: flex; justify-content: center; gap: 10px; pointer-events: none; }
+  .recap-actions .btn { pointer-events: auto; min-height: 48px; border: 2px solid #0d1424; color: #0d1424; }
+  .recap-actions .btn:hover { background: #0d14241f; }
+  .recap-actions .btn-ink, .recap-actions .btn-ink:hover { background: #0d1424; color: #fff; }
+
+  #recap.paused * { animation-play-state: paused !important; }
+  @keyframes aperture { from { clip-path: circle(0 at 50% 50%); } to { clip-path: circle(100vmax at 50% 50%); } }
+  @keyframes stretch { from { transform: scaleX(0); } }
+  @keyframes wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 -5% 0 0); } }
+  @keyframes lock { from { transform: scale(2.6) rotate(50deg); opacity: 0; } }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes grow-x { from { transform: scaleX(0); } }
+  @keyframes grow-y { from { transform: scaleY(0); } }
+  @media (prefers-reduced-motion: reduce) { #recap * { animation: none !important; } }
+
+  @media (max-width: 760px) {
+    .page { padding: 14px 14px 88px; }
+    .log { grid-template-columns: minmax(0, 1fr); padding: 18px 16px; gap: 16px; margin-bottom: 28px; }
+    .log .bar, .details { grid-column: 1; grid-row: auto; }
+    .sum { gap: 0 7px; }
+    .sum input, .sum output { height: 84px; font-size: clamp(2rem, 10.5vw, 3.25rem); }
+    .sum .long { font-size: clamp(1.375rem, 6.5vw, 2rem); }
+    .sum output, .sum .op { line-height: 84px; }
+    .sum .op { height: 84px; font-size: 1.5rem; }
+    .log .submit .btn { width: 100%; }
+    .game-head h2 { font-size: 1.75rem; }
+    .promo { padding: 20px 16px; }
+    .promo svg { display: none; }
+    .top h1 { font-size: 1rem; }
+    .promo h2 { font-size: 2rem; }
+    .promo-actions, .promo-actions .btn { flex: 1 1 auto; }
+    .totals { gap: 12px 28px; }
+    .totals dd { font-size: 2.125rem; }
+    .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    /* Each session: date and numbers on one line, notes and actions below */
+    .sessions tr { display: grid; grid-template-columns: minmax(0, 1fr) 44px 44px 52px 64px; column-gap: 6px; }
+    .sessions tbody tr { border-top: 1px solid var(--line); padding: 8px 0 4px; }
+    .sessions th, .sessions td, .sessions th:first-child, .sessions td:first-child { padding: 0; border: 0; width: auto; }
+    .sessions th { padding-bottom: 6px; font-size: .6875rem; letter-spacing: .03em; }
+    .sessions th:last-child { display: none; }
+    .sessions td:first-child { display: contents; }
+    .sessions td:first-child > span { text-align: left; }
+    .sessions td .note { text-align: left; grid-column: 1 / -1; grid-row: 2; margin-top: 2px; }
+    .sessions td:last-child { grid-column: 1 / -1; grid-row: 3; }
+    .compare th, .compare td { padding-left: 8px; padding-right: 8px; }
+    .avatars { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .socials-form { grid-template-columns: minmax(0, 1fr); }
+    .board li { grid-template-columns: 28px 40px minmax(0, 1fr) auto; gap: 6px 10px; padding: 10px 14px 12px 10px; }
+    .board .avatar { width: 40px; height: 40px; }
+    .board .value { font-size: 1.75rem; }
+    .profile-card h2, .player-head h2 { font-size: 1.375rem; font-stretch: 100%; }
+    .top { flex-wrap: wrap; row-gap: 12px; }
+    .top-actions { margin-left: auto; }
+    .avatar.big { width: 80px; height: 80px; }
+    .row-actions { justify-content: flex-start; gap: 16px; }
+    .row-actions button { min-height: 40px; padding: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { .bar i { transition: none; } }
+  /* No pointer to colour on touch screens */
+  @media (hover: none), (pointer: coarse) { #cursorButton { display: none; } }
+</style>
+<!-- Display font for the recap: Anybody, by The Anybody Project Authors, SIL Open Font License 1.1 -->
+<style>
+  @font-face { font-family: Anybody; font-weight: 800; font-stretch: 50% 150%; src: url(data:font/woff2;base64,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) format("woff2"); }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <h1><a href="#" data-home><img id="logo" alt="" src="data:image/webp;base64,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">Game Stats Tracker</a></h1>
+    <div class="top-actions">
+      <button class="btn btn-icon" id="cursorButton" type="button" aria-label="Cursor colour" title="Cursor colour"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 3v23l6.5-6.5L16 29l4.5-2.2L16 17.5h9z" fill="var(--cursor-color, #a3e635)"/></svg></button>
+      <a class="btn" id="friendsButton" href="#friends" data-page="friends">Friends<span class="badge" id="friendsBadge" aria-hidden="true" hidden></span></a>
+      <button class="btn" id="addGame" type="button">Add game</button>
+    </div>
+  </header>
+
+  <p class="warning" id="storageWarning" role="alert" hidden></p>
+
+  <form class="log" id="logForm" novalidate hidden>
+    <h2>Log a session</h2>
+    <div class="sum">
+      <div><label for="logKills">Kills</label><input class="score" id="logKills" type="number" inputmode="numeric" min="0" max="99999" step="1" placeholder="0" autocomplete="off"></div>
+      <span class="op score" aria-hidden="true">÷</span>
+      <div><label for="logDeaths">Deaths</label><input class="score" id="logDeaths" type="number" inputmode="numeric" min="0" max="99999" step="1" placeholder="0" autocomplete="off"></div>
+      <span class="op score" aria-hidden="true">=</span>
+      <div class="result"><span>K/D</span><output class="score" id="logResult" for="logKills logDeaths">0.00</output></div>
+    </div>
+    <div class="bar" id="logBar" aria-hidden="true"><i></i><i></i></div>
+    <div class="details">
+      <label class="field"><span>Game</span><select id="logGame"></select></label>
+      <label class="field"><span>Date</span><input id="logDate" type="date"></label>
+      <label class="field"><span>Hours played (optional)</span><input id="logHours" type="number" inputmode="decimal" min="0" max="24" step="any" placeholder="1.5" autocomplete="off"></label>
+      <label class="field"><span>Notes (optional)</span><input id="logNotes" type="text" maxlength="300" autocomplete="off"></label>
+    </div>
+    <div class="submit">
+      <p class="error" id="logError" role="alert"></p>
+      <button class="btn btn-main" type="submit">Log session</button>
+    </div>
+  </form>
+
+  <main id="view"></main>
+</div>
+
+<dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+<dialog id="recap" aria-label="Year recap">
+  <div id="recapSlides" aria-hidden="true"></div>
+  <p class="sr" id="recapSay" aria-live="polite"></p>
+  <button class="recap-nav" id="recapBack" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+  <button class="recap-nav" id="recapNext" type="button" aria-label="Next" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+  <div class="recap-top">
+    <div class="recap-ticks" id="recapTicks" aria-hidden="true"></div>
+    <div class="recap-tools">
+      <button type="button" id="recapPause" aria-label="Pause"></button>
+      <button type="button" id="recapClose" aria-label="Close recap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    </div>
+  </div>
+  <div class="recap-actions" id="recapActions" hidden>
+    <button class="btn btn-ink" type="button" id="recapSave">Save image</button>
+    <button class="btn" type="button" id="recapReplay">Play again</button>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(() => {
+  "use strict";
+
+  const STORAGE_KEY = "game-stats-tracker";
+  const $ = (id) => document.getElementById(id);
+  const view = $("view");
+  const dialog = $("dialog");
+
+  // ---------- Saved data ----------
+  // { games: [{ id, name, sessions: [{ id, kills, deaths, hours?, date, notes, created }] }] }
+
+  let state = { games: [] };
+
+  function load() {
+    let raw = null;
+    try {
+      raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) { state = { games: [] }; return; }
+      const data = JSON.parse(raw);
+      if (!Array.isArray(data.games)) throw new Error("Unexpected data");
+      state = data;
+    } catch {
+      state = { games: [] };
+      if (raw) {
+        // Keep the unreadable copy, so the next save doesn't wipe it.
+        try { localStorage.setItem(STORAGE_KEY + "-backup", raw); } catch {}
+        warn(`Your saved data couldn't be read. A copy is kept in this browser's storage as "${STORAGE_KEY}-backup".`);
+      } else {
+        warn("This browser is blocking storage, so anything you log will be lost when you close the page.");
+      }
+    }
+  }
+
+  function save() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch {
+      warn("Your latest change couldn't be saved in this browser. It will be lost when you close the page.");
+    }
+    publishSoon(); // keeps your friends' view of your stats up to date
+  }
+
+  function warn(message) {
+    $("storageWarning").textContent = message;
+    $("storageWarning").hidden = false;
+  }
+
+  // ---------- Helpers ----------
+
+  const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+  const esc = (text) => String(text).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+  const plural = (n, word) => `${n.toLocaleString()} ${word}${n === 1 ? "" : "s"}`;
+
+  // With 0 deaths, the K/D is the number of kills.
+  const ratio = (kills, deaths) => (deaths === 0 ? kills : kills / deaths);
+  const kd = (kills, deaths) => ratio(kills, deaths).toFixed(2);
+
+  // Local date, not UTC, so a late-night session gets the right day.
+  function today() {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  }
+
+  function showDate(iso, withYear = true) {
+    const [y, m, d] = iso.split("-").map(Number);
+    return new Date(y, m - 1, d).toLocaleDateString("en-GB", { day: "numeric", month: "short", ...(withYear && { year: "numeric" }) });
+  }
+
+  // Hours are optional: older sessions, and ones logged without them, count as 0.
+  const hoursOf = (sessions) => sessions.reduce((sum, s) => sum + (s.hours ?? 0), 0);
+  const hasHours = (sessions) => sessions.some((s) => s.hours != null);
+  const showHours = (n) => (Math.round(n * 100) / 100).toLocaleString(undefined, { maximumFractionDigits: 2 });
+  const hoursText = (n) => `${showHours(n)} ${Math.round(n * 100) === 100 ? "hour" : "hours"}`;
+  const readHours = (input) => (input.validity.badInput ? "?" : input.value.trim());
+  const toHours = (value) => (value === "" ? undefined : Math.round(+value * 100) / 100);
+
+  const oldestFirst = (a, b) => a.date.localeCompare(b.date) || a.created - b.created;
+  const findGame = (id) => state.games.find((g) => g.id === id);
+
+  function statsFor(game) {
+    const kills = game.sessions.reduce((sum, s) => sum + s.kills, 0);
+    const deaths = game.sessions.reduce((sum, s) => sum + s.deaths, 0);
+    const best = game.sessions.reduce((top, s) => Math.max(top, ratio(s.kills, s.deaths)), 0);
+    return { kills, deaths, count: game.sessions.length, kd: kd(kills, deaths), best: best.toFixed(2), hours: hoursOf(game.sessions), timed: hasHours(game.sessions) };
+  }
+
+  function barHtml(kills, deaths, className = "") {
+    const on = kills + deaths > 0;
+    return `<div class="bar ${on ? "on" : ""} ${className}" aria-hidden="true"><i style="flex-grow:${on ? kills : 1}"></i><i style="flex-grow:${on ? deaths : 1}"></i></div>`;
+  }
+
+  // Returns an error message, or "" when the session is fine.
+  function checkSession({ kills, deaths, date, hours = "" }) {
+    const valid = (v) => /^\d{1,5}$/.test(v);
+    if (kills === "" && deaths === "") return "Enter your kills and deaths.";
+    if (!valid(kills)) return "Enter kills as a whole number, 0 or more.";
+    if (!valid(deaths)) return "Enter deaths as a whole number, 0 or more.";
+    if (hours !== "" && !(/^(\d{1,2}(\.\d{0,2})?|\.\d{1,2})$/.test(hours) && +hours <= 24)) return "Enter hours played as a number from 0 to 24, like 1.5.";
+    if (!date) return "Pick a date.";
+    if (date > today()) return "Pick today or an earlier date.";
+    return "";
+  }
+
+  function checkName(name, ignoreId) {
+    if (!name) return "Enter a name for the game.";
+    const taken = state.games.some((g) => g.id !== ignoreId && g.name.toLowerCase() === name.toLowerCase());
+    return taken ? `You already have a game called ${name}.` : "";
+  }
+
+  let toastTimer;
+  function toast(message) {
+    $("toast").textContent = message;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { $("toast").textContent = ""; }, 3500);
+  }
+
+  // ---------- Moving between all games and one game ----------
+
+  let openId = null;
+
+  function idFromHash() {
+    const match = location.hash.match(/^#game-(.+)$/);
+    return match && findGame(match[1]) ? match[1] : null;
+  }
+
+  function readHash() {
+    if (location.hash === "#friends") return { page: "friends", playerId: null };
+    const player = location.hash.match(/^#player-([A-Za-z0-9]+)$/);
+    if (player) return { page: "player", playerId: player[1] };
+    return { game: idFromHash() };
+  }
+
+  function go(id) {
+    openId = id;
+    page = playerId = null;
+    try { location.hash = id ? `game-${id}` : ""; } catch {}
+    render();
+    if (id) $("logGame").value = id;
+    window.scrollTo(0, 0);
+    view.querySelector("h2[tabindex]")?.focus({ preventScroll: true });
+  }
+
+  window.addEventListener("hashchange", () => {
+    const r = readHash();
+    if (r.page) { if (r.page !== page || r.playerId !== playerId) showPage(r.page, r.playerId); }
+    else if (page || r.game !== openId) go(r.game);
+  });
+
+  // ---------- Screens ----------
+
+  function render() {
+    if (openId && !findGame(openId)) openId = null;
+    renderLogForm();
+    $("addGame").hidden = state.games.length === 0;
+    renderFriendsButton();
+    if (page) {
+      $("logForm").hidden = true;
+      if (page === "friends") renderFriends();
+      else renderPlayer(playerId);
+    }
+    else if (!state.games.length) renderFirstRun();
+    else if (openId) renderGame(findGame(openId));
+    else renderGames();
+  }
+
+  function renderLogForm() {
+    const select = $("logGame");
+    const current = select.value;
+    $("logForm").hidden = state.games.length === 0;
+    select.innerHTML = state.games.map((g) => `<option value="${esc(g.id)}">${esc(g.name)}</option>`).join("");
+    if (findGame(current)) select.value = current;
+    else select.value = openId || lastPlayedId();
+  }
+
+  function lastPlayedId() {
+    let id = state.games[0]?.id ?? "";
+    let latest = -1;
+    for (const g of state.games) for (const s of g.sessions) if (s.created > latest) { latest = s.created; id = g.id; }
+    return id;
+  }
+
+  function renderFirstRun() {
+    view.innerHTML = `
+      <section class="empty">
+        <h2>Add your first game</h2>
+        <p class="muted">Then log your kills and deaths after each session to see how your K/D changes.</p>
+        <form novalidate>
+          <label class="field"><span>Game name</span><input name="name" maxlength="60" autocomplete="off" placeholder="Valorant"></label>
+          <button class="btn btn-main" type="submit">Add game</button>
+          <p class="error" role="alert"></p>
+        </form>
+      </section>`;
+    const form = view.querySelector("form");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      form.querySelector(".error").textContent = addGame(form.elements.name.value.trim());
+    });
+  }
+
+  function renderGames() {
+    view.innerHTML = `
+      ${promoHtml()}
+      <div class="section-head"><h2 tabindex="-1">Your games</h2>${state.games.some((g) => hasHours(g.sessions))
+        ? `<span class="muted">${hoursText(state.games.reduce((sum, g) => sum + hoursOf(g.sessions), 0))} played in total</span>` : ""}</div>
+      <div class="games">${state.games.map((g) => {
+        const s = statsFor(g);
+        return `
+          <a class="game" href="#game-${esc(g.id)}" data-open="${esc(g.id)}">
+            <h3>${esc(g.name)}</h3>
+            <span class="kd score">${s.count ? s.kd : "–"}<small>Overall K/D</small></span>
+            ${barHtml(s.kills, s.deaths)}
+            <span class="facts">${s.count
+              ? `<span><b>${s.count.toLocaleString()}</b> session${s.count === 1 ? "" : "s"}</span><span>Best session <b>${s.best}</b></span>`
+              : "<span>No sessions yet</span>"}</span>
+          </a>`;
+      }).join("")}</div>`;
+  }
+
+  function renderGame(game) {
+    const s = statsFor(game);
+    const sessions = [...game.sessions].sort(oldestFirst);
+    view.innerHTML = `
+      <a class="back" href="#" data-home>Back to all games</a>
+      <div class="game-head">
+        <h2 tabindex="-1">${esc(game.name)}</h2>
+        <div>
+          <button class="btn" type="button" data-rename>Rename</button>
+          <button class="btn btn-danger" type="button" data-delete-game>Delete game</button>
+        </div>
+      </div>
+      ${s.count === 0 ? `
+        <div class="empty">
+          <h2>No sessions yet</h2>
+          <p class="muted">Enter your kills and deaths in the form above to log your first one.</p>
+        </div>` : `
+        <dl class="totals">
+          <div><dt>Overall K/D</dt><dd class="score">${s.kd}</dd></div>
+          <div><dt>Best session</dt><dd class="score">${s.best}</dd></div>
+          <div><dt>Sessions</dt><dd class="score">${s.count.toLocaleString()}</dd></div>
+          <div><dt>Hours played</dt><dd class="score">${s.timed ? showHours(s.hours) : "–"}</dd></div>
+        </dl>
+        ${barHtml(s.kills, s.deaths, "totals-bar")}
+        <p class="facts"><span>${plural(s.kills, "kill")}</span><span>${plural(s.deaths, "death")}</span></p>
+        <section class="block">
+          <h3>K/D over time</h3>
+          ${s.count < 2
+            ? `<p class="muted">Log one more session to see your chart.</p>`
+            : `<div class="chart" id="chart"></div><p class="muted chart-note">Dashed line: 1.00, one kill for every death.</p>`}
+        </section>
+        <section class="block">
+          <h3>Sessions</h3>
+          <table class="sessions">
+            <thead><tr><th scope="col">Date</th><th scope="col">Hours</th><th scope="col">Kills</th><th scope="col">Deaths</th><th scope="col">K/D</th><th scope="col" aria-label="Actions"></th></tr></thead>
+            <tbody>${[...sessions].reverse().map((x) => `
+              <tr>
+                <td><span>${showDate(x.date)}</span>${x.notes ? `<div class="note">${esc(x.notes)}</div>` : ""}</td>
+                <td>${x.hours != null ? showHours(x.hours) : "–"}</td>
+                <td>${x.kills}</td>
+                <td>${x.deaths}</td>
+                <td><span class="score">${kd(x.kills, x.deaths)}</span></td>
+                <td><div class="row-actions">
+                  <button type="button" data-edit="${esc(x.id)}" aria-label="Edit session from ${showDate(x.date)}">Edit</button>
+                  <button type="button" data-delete="${esc(x.id)}" aria-label="Delete session from ${showDate(x.date)}">Delete</button>
+                </div></td>
+              </tr>`).join("")}</tbody>
+          </table>
+        </section>`}`;
+    if (s.count >= 2) drawChart($("chart"), sessions);
+  }
+
+  // ---------- Line chart ----------
+
+  function drawChart(box, sessions) {
+    const values = sessions.map((s) => ratio(s.kills, s.deaths));
+    const W = Math.max(260, box.clientWidth - 24);
+    const H = W < 500 ? 210 : 260;
+    const pad = { top: 14, right: 14, bottom: 28, left: 40 };
+
+    // Round the axis up to a clean step, always including the 1.00 line.
+    const peak = Math.max(1.2, ...values);
+    const rough = peak / 4;
+    const power = 10 ** Math.floor(Math.log10(rough));
+    const step = [1, 2, 2.5, 5, 10].map((n) => n * power).find((n) => n >= rough);
+    const top = Math.ceil(peak / step - 1e-9) * step;
+    const decimals = step >= 1 && step % 1 === 0 ? 0 : step * 10 % 1 === 0 ? 1 : 2;
+
+    const x = (i) => pad.left + (i * (W - pad.left - pad.right)) / (values.length - 1);
+    const y = (v) => pad.top + (1 - v / top) * (H - pad.top - pad.bottom);
+
+    let grid = "";
+    for (let t = 0; t <= top + 1e-9; t += step) {
+      grid += `<line x1="${pad.left}" x2="${W - pad.right}" y1="${y(t)}" y2="${y(t)}" stroke="#22325a"/>
+               <text x="${pad.left - 8}" y="${y(t) + 4}" text-anchor="end">${t.toFixed(decimals)}</text>`;
+    }
+
+    // As many date labels as fit. Sessions are evenly spaced, so repeated dates are skipped.
+    const slots = Math.min(values.length, Math.max(2, Math.floor((W - pad.left) / 110)));
+    const manyYears = sessions[0].date.slice(0, 4) !== sessions.at(-1).date.slice(0, 4);
+    let dates = "";
+    let previous = "";
+    for (let n = 0; n < slots; n++) {
+      const i = Math.round((n * (values.length - 1)) / (slots - 1));
+      if (sessions[i].date === previous) continue;
+      previous = sessions[i].date;
+      const anchor = i === 0 ? "start" : i === values.length - 1 ? "end" : "middle";
+      dates += `<text x="${x(i)}" y="${H - 6}" text-anchor="${anchor}">${showDate(previous, manyYears)}</text>`;
+    }
+
+    const points = values.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`);
+    const dots = values.length > 40 ? "" : points.map((p) => {
+      const [cx, cy] = p.split(",");
+      return `<circle cx="${cx}" cy="${cy}" r="4" fill="#a3e635" stroke="#151f38" stroke-width="2"/>`;
+    }).join("");
+
+    box.innerHTML = `
+      <svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Line chart of K/D for ${values.length} sessions, oldest to newest. The sessions table below lists every value.">
+        ${grid}
+        <line x1="${pad.left}" x2="${W - pad.right}" y1="${y(1)}" y2="${y(1)}" stroke="#8f9db3" stroke-dasharray="4 4"/>
+        ${dates}
+        <polyline points="${points.join(" ")}" fill="none" stroke="#a3e635" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        ${dots}
+        <g class="cursor" visibility="hidden">
+          <line y1="${pad.top}" y2="${H - pad.bottom}" stroke="#8f9db3"/>
+          <circle r="6" fill="#a3e635" stroke="#151f38" stroke-width="2"/>
+        </g>
+      </svg>
+      <div class="tip" hidden></div>`;
+
+    const svg = box.querySelector("svg");
+    const cursor = box.querySelector(".cursor");
+    const tip = box.querySelector(".tip");
+
+    function point(e) {
+      const r = svg.getBoundingClientRect();
+      const px = ((e.clientX - r.left) / r.width) * W;
+      const i = Math.max(0, Math.min(values.length - 1, Math.round(((px - pad.left) / (W - pad.left - pad.right)) * (values.length - 1))));
+      const s = sessions[i];
+      cursor.setAttribute("visibility", "visible");
+      cursor.firstElementChild.setAttribute("x1", x(i));
+      cursor.firstElementChild.setAttribute("x2", x(i));
+      cursor.lastElementChild.setAttribute("cx", x(i));
+      cursor.lastElementChild.setAttribute("cy", y(values[i]));
+      tip.innerHTML = `<b>${kd(s.kills, s.deaths)}</b>${plural(s.kills, "kill")}, ${plural(s.deaths, "death")}${s.hours != null ? `, ${hoursText(s.hours)}` : ""}<br><span class="muted">${showDate(s.date)}</span>`;
+      tip.hidden = false;
+      const at = r.left - box.getBoundingClientRect().left + (x(i) / W) * r.width;
+      const left = at + 14 + tip.offsetWidth > box.clientWidth ? at - 14 - tip.offsetWidth : at + 14;
+      tip.style.left = `${Math.max(4, left)}px`;
+    }
+    svg.addEventListener("pointermove", point);
+    svg.addEventListener("pointerdown", point);
+    svg.addEventListener("pointerleave", () => { tip.hidden = true; cursor.setAttribute("visibility", "hidden"); });
+  }
+
+  let resizeTimer;
+  let lastWidth = window.innerWidth;
+  window.addEventListener("resize", () => {
+    if (window.innerWidth === lastWidth) return;
+    lastWidth = window.innerWidth;
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      const game = openId && findGame(openId);
+      if (game && $("chart")) drawChart($("chart"), [...game.sessions].sort(oldestFirst));
+    }, 120);
+  });
+
+  // ---------- Logging a session ----------
+
+  let dateChanged = false;
+
+  function resetDate() {
+    $("logDate").max = today();
+    if (!dateChanged) $("logDate").value = today();
+  }
+
+  function updateResult() {
+    const kills = Math.max(0, parseInt($("logKills").value, 10) || 0);
+    const deaths = Math.max(0, parseInt($("logDeaths").value, 10) || 0);
+    const text = kd(kills, deaths);
+    $("logResult").textContent = text;
+    $("logResult").classList.toggle("long", text.length > 4);
+    for (const id of ["logKills", "logDeaths"]) $(id).classList.toggle("long", $(id).value.length > 3);
+    const on = kills + deaths > 0;
+    $("logBar").classList.toggle("on", on);
+    $("logBar").children[0].style.flexGrow = on ? kills : 1;
+    $("logBar").children[1].style.flexGrow = on ? deaths : 1;
+  }
+
+  $("logKills").addEventListener("input", updateResult);
+  $("logDeaths").addEventListener("input", updateResult);
+  $("logDate").addEventListener("change", () => { dateChanged = true; });
+  // If the page was left open overnight, move the date on to today.
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) resetDate(); });
+
+  $("logForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const entry = { kills: $("logKills").value.trim(), deaths: $("logDeaths").value.trim(), date: $("logDate").value, hours: readHours($("logHours")) };
+    const error = checkSession(entry);
+    $("logError").textContent = error;
+    if (error) {
+      (/kills/.test(error) ? $("logKills") : /deaths/.test(error) ? $("logDeaths") : /hours/.test(error) ? $("logHours") : $("logDate")).focus();
+      return;
+    }
+    const game = findGame($("logGame").value);
+    const session = { id: newId(), kills: +entry.kills, deaths: +entry.deaths, hours: toHours(entry.hours), date: entry.date, notes: $("logNotes").value.trim(), created: Date.now() };
+    if (session.hours === undefined) delete session.hours;
+    game.sessions.push(session);
+    save();
+
+    $("logKills").value = $("logDeaths").value = $("logHours").value = $("logNotes").value = "";
+    dateChanged = false;
+    resetDate();
+    updateResult();
+    render();
+    document.activeElement?.blur(); // closes the phone keyboard
+    toast(`Session logged: ${kd(session.kills, session.deaths)} K/D in ${game.name}`);
+  });
+
+  // ---------- Dialogs ----------
+
+  // onSubmit returns an error message to show, or nothing to close the dialog.
+  // It can also return a promise of one, for changes saved online.
+  function openDialog({ title, body, action, danger, wide, onSubmit }) {
+    dialog.className = wide ? "wide" : "";
+    dialog.innerHTML = `
+      <h2 id="dialogTitle">${esc(title)}</h2>
+      <form novalidate>
+        ${body}
+        <p class="error" role="alert"></p>
+        <div class="actions">
+          <button class="btn" type="button" data-cancel>Cancel</button>
+          <button class="btn ${danger ? "btn-danger-fill" : "btn-main"}" type="submit">${esc(action)}</button>
+        </div>
+      </form>`;
+    const form = dialog.querySelector("form");
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const submit = form.querySelector('[type="submit"]');
+      if (submit.disabled) return;
+      let error = onSubmit(form.elements);
+      if (error instanceof Promise) {
+        submit.disabled = true;
+        error = await error.catch(() => "Something went wrong. Try again.");
+        submit.disabled = false;
+      }
+      if (error) form.querySelector(".error").textContent = error;
+      else if (dialog.querySelector("form") === form) dialog.close();
+    });
+    dialog.querySelector("[data-cancel]").addEventListener("click", () => dialog.close());
+    dialog.showModal();
+    // Start on the first field, or on Cancel when the dialog deletes something.
+    const first = dialog.querySelector("input") || dialog.querySelector("[data-cancel]");
+    first.focus();
+    if (first.type === "text") first.select();
+  }
+
+  const nameField = (value = "") =>
+    `<label class="field"><span>Game name</span><input type="text" name="name" maxlength="60" autocomplete="off" value="${esc(value)}"></label>`;
+
+  function addGame(name) {
+    const error = checkName(name);
+    if (error) return error;
+    const game = { id: newId(), name, sessions: [] };
+    state.games.push(game);
+    save();
+    render();
+    $("logGame").value = game.id;
+    toast(`${name} added`);
+    return "";
+  }
+
+  function renameGame(game) {
+    openDialog({
+      title: "Rename game", body: nameField(game.name), action: "Save name",
+      onSubmit: (f) => {
+        const name = f.name.value.trim();
+        const error = checkName(name, game.id);
+        if (error) return error;
+        game.name = name;
+        save();
+        render();
+        toast("Name saved");
+      },
+    });
+  }
+
+  function deleteGame(game) {
+    const n = game.sessions.length;
+    openDialog({
+      title: `Delete ${game.name}?`,
+      body: `<p>${n ? `This also deletes its ${plural(n, "session")}. ` : ""}You can't undo this.</p>`,
+      action: "Delete game", danger: true,
+      onSubmit: () => {
+        state.games = state.games.filter((g) => g.id !== game.id);
+        save();
+        go(null);
+        toast(`${game.name} deleted`);
+      },
+    });
+  }
+
+  function editSession(game, s) {
+    openDialog({
+      title: "Edit session",
+      body: `
+        <div class="pair">
+          <label class="field"><span>Kills</span><input type="number" inputmode="numeric" min="0" step="1" name="kills" value="${s.kills}"></label>
+          <label class="field"><span>Deaths</span><input type="number" inputmode="numeric" min="0" step="1" name="deaths" value="${s.deaths}"></label>
+        </div>
+        <label class="field"><span>Date</span><input type="date" name="date" max="${today()}" value="${esc(s.date)}"></label>
+        <label class="field"><span>Hours played (optional)</span><input type="number" inputmode="decimal" min="0" max="24" step="any" name="hours" value="${s.hours ?? ""}"></label>
+        <label class="field"><span>Notes (optional)</span><input type="text" name="notes" maxlength="300" autocomplete="off" value="${esc(s.notes)}"></label>`,
+      action: "Save changes",
+      onSubmit: (f) => {
+        const entry = { kills: f.kills.value.trim(), deaths: f.deaths.value.trim(), date: f.date.value, hours: readHours(f.hours) };
+        const error = checkSession(entry);
+        if (error) return error;
+        Object.assign(s, { kills: +entry.kills, deaths: +entry.deaths, hours: toHours(entry.hours), date: entry.date, notes: f.notes.value.trim() });
+        if (s.hours === undefined) delete s.hours;
+        save();
+        render();
+        toast("Changes saved");
+      },
+    });
+  }
+
+  function deleteSession(game, s) {
+    openDialog({
+      title: "Delete this session?",
+      body: `<p>${showDate(s.date)}: ${plural(s.kills, "kill")}, ${plural(s.deaths, "death")}${s.hours != null ? `, ${hoursText(s.hours)}` : ""}. You can't undo this.</p>`,
+      action: "Delete session", danger: true,
+      onSubmit: () => {
+        game.sessions = game.sessions.filter((x) => x.id !== s.id);
+        save();
+        render();
+        toast("Session deleted");
+      },
+    });
+  }
+
+
+  // ---------- Cursor colour ----------
+  // Saved apart from the games, so it never touches your sessions.
+
+  const CURSOR_KEY = STORAGE_KEY + "-cursor";
+  const CURSOR_COLORS = [["#a3e635", "Lime"], ["#22d3ee", "Cyan"], ["#f43f5e", "Red"], ["#8b5cf6", "Purple"], ["#fcee0a", "Yellow"], ["#ffffff", "White"]];
+  let cursorColor = CURSOR_COLORS[0][0];
+
+  // How light a colour is, from 0 (black) to 1 (white).
+  function lightness(hex) {
+    const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+
+  // An arrow for pointing, and a sight, like the logo's, for things you can click.
+  function cursorImages(color) {
+    const edge = lightness(color) > 0.2 ? "#0d1424" : "#ffffff";
+    const svg = (body) => `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">${body}</svg>`)}`;
+    const arrow = "M5 3v23l6.5-6.5L16 29l4.5-2.2L16 17.5h9z";
+    const ring = (w, c) => `<circle cx="16" cy="16" r="9" fill="none" stroke="${c}" stroke-width="${w}" pathLength="4" stroke-dasharray=".62 .38" stroke-dashoffset="-.19"/>`;
+    const cross = (w, c) => `<path d="M16 2v8M16 22v8M2 16h8M22 16h8" stroke="${c}" stroke-width="${w}"/>`;
+    return {
+      arrow: svg(`<path d="${arrow}" fill="${color}" stroke="${edge}" stroke-width="1.8" stroke-linejoin="miter"/>`),
+      sight: svg(`${ring(5.2, edge)}${cross(5.2, edge)}<circle cx="16" cy="16" r="3.2" fill="${edge}"/>${ring(2.4, color)}${cross(2.4, color)}<circle cx="16" cy="16" r="1.8" fill="${color}"/>`),
+    };
+  }
+
+  function showCursor(color) {
+    const { arrow, sight } = cursorImages(color);
+    const root = document.documentElement.style;
+    root.setProperty("--cursor", `url("${arrow}") 5 3, default`);
+    root.setProperty("--cursor-hand", `url("${sight}") 16 16, pointer`);
+    root.setProperty("--cursor-color", color);
+    // A very dark colour would hide the text cursor, so typing keeps the normal one.
+    root.setProperty("--caret", lightness(color) > 0.05 ? color : "auto");
+    const preview = dialog.querySelector(".cursor-preview");
+    if (preview) [preview.children[0].src, preview.children[1].src] = [arrow, sight];
+  }
+
+  function loadCursor() {
+    let saved = null;
+    try { saved = localStorage.getItem(CURSOR_KEY); } catch {}
+    cursorColor = /^#[0-9a-f]{6}$/.test(saved ?? "") ? saved : CURSOR_COLORS[0][0];
+    showCursor(cursorColor);
+  }
+
+  function pickCursor() {
+    let chosen = cursorColor;
+    let saved = false;
+    openDialog({
+      title: "Cursor colour",
+      body: `
+        <fieldset class="swatches"><legend class="sr">Colours</legend>${CURSOR_COLORS.map(([c, name]) => `
+          <label class="swatch" style="--c:${c}"><input type="radio" name="color" value="${c}"${c === chosen ? " checked" : ""}><i></i>${name}</label>`).join("")}
+        </fieldset>
+        <label class="field"><span>Or pick any colour</span><input type="color" name="custom" value="${chosen}"></label>
+        <div class="cursor-preview"><img alt=""><img alt=""><p>Your pointer changes as you pick, so you can try it out here.</p></div>`,
+      action: "Save colour",
+      onSubmit: () => {
+        cursorColor = chosen;
+        saved = true;
+        try { localStorage.setItem(CURSOR_KEY, chosen); } catch {}
+        toast("Cursor colour saved");
+      },
+    });
+    const form = dialog.querySelector("form");
+    form.addEventListener("input", (e) => {
+      chosen = e.target.value.toLowerCase();
+      if (e.target.name === "color") form.elements.custom.value = chosen;
+      else for (const radio of form.querySelectorAll("[name=color]")) radio.checked = radio.value === chosen;
+      showCursor(chosen);
+    });
+    showCursor(chosen);
+    (form.querySelector("[name=color]:checked") || form.elements.custom).focus();
+    // Closing without saving puts the old colour back.
+    dialog.addEventListener("close", () => { if (!saved) showCursor(cursorColor); }, { once: true });
+  }
+
+  $("cursorButton").addEventListener("click", pickCursor);
+
+  // ---------- Friends ----------
+  // Profiles, friend requests and comparing stats need an online database, so this part uses
+  // Firebase. Your sessions stay in this browser: only your profile, your socials and your
+  // totals for each game are shared, and only your friends can see the totals and socials.
+
+  // Paste the settings of your Firebase web app here to switch friends on.
+  const FIREBASE_CONFIG = null;
+  const FIREBASE_SDK = "https://www.gstatic.com/firebasejs/13.5.1/";
+  const SIGNED_IN_KEY = STORAGE_KEY + "-signed-in";
+
+  const social = {
+    status: FIREBASE_CONFIG ? "idle" : "off", // off, idle, loading, ready or failed
+    authKnown: false,
+    user: null, // the signed-in account
+    profile: undefined, // your profile: undefined while it loads, null before you make one
+    card: null, // your socials and totals
+    error: "",
+    friends: [], // their account ids
+    incoming: [],
+    outgoing: [],
+    people: new Map(), // account id → public profile
+    cards: new Map(), // account id → a friend's socials and totals
+    watching: [],
+    friendWatch: new Map(),
+    published: false,
+  };
+  let fb = null; // the Firebase modules, once loaded
+  let page = null; // "friends" or "player" when one of those screens is open
+  let playerId = null;
+
+  const ref = (...path) => fb.F.doc(fb.db, ...path);
+  const warn2 = (e) => console.warn(e);
+
+  function startSocial() {
+    if (social.status !== "idle") return;
+    social.status = "loading";
+    Promise.all(["app", "auth", "firestore"].map((m) => import(`${FIREBASE_SDK}firebase-${m}.js`)))
+      .then(([App, A, F]) => {
+        const app = App.initializeApp(FIREBASE_CONFIG);
+        fb = { A, F, auth: A.getAuth(app), db: F.getFirestore(app) };
+        if (window.GST_EMULATOR) {
+          A.connectAuthEmulator(fb.auth, "http://127.0.0.1:9099", { disableWarnings: true });
+          F.connectFirestoreEmulator(fb.db, "127.0.0.1", 8080);
+        }
+        social.status = "ready";
+        A.onAuthStateChanged(fb.auth, onUser);
+      })
+      .catch((e) => {
+        console.warn(e);
+        social.status = "failed";
+        renderSocial();
+      });
+  }
+
+  function onUser(user) {
+    for (const stop of social.watching) stop();
+    for (const stops of social.friendWatch.values()) stops.forEach((stop) => stop());
+    social.watching = [];
+    social.friendWatch.clear();
+    social.cards.clear();
+    Object.assign(social, { user, authKnown: true, profile: user ? undefined : null, card: null, error: "", friends: [], incoming: [], outgoing: [], published: false });
+    try { user ? localStorage.setItem(SIGNED_IN_KEY, "1") : localStorage.removeItem(SIGNED_IN_KEY); } catch {}
+    renderSocial();
+    if (!user) return;
+
+    const { F } = fb;
+    const uid = user.uid;
+    const failed = (e) => {
+      console.warn(e);
+      social.error = e.code === "permission-denied" ? "rules" : "connection";
+      renderSocial();
+    };
+    const watch = (target, fn) => social.watching.push(F.onSnapshot(target, fn, failed));
+    watch(ref("profiles", uid), (snap) => {
+      social.profile = snap.exists() ? snap.data() : null;
+      if (social.profile) {
+        social.people.set(uid, social.profile);
+        if (!social.published) publishSoon(0);
+      }
+      renderSocial();
+    });
+    watch(ref("cards", uid), (snap) => { social.card = snap.exists() ? snap.data() : null; renderSocial(); });
+    watch(F.collection(fb.db, "profiles", uid, "friends"), (snap) => {
+      social.friends = snap.docs.map((d) => d.id);
+      watchFriends();
+      renderSocial();
+    });
+    const requests = F.collection(fb.db, "requests");
+    watch(F.query(requests, F.where("to", "==", uid)), (snap) => {
+      social.incoming = snap.docs.map((d) => d.data());
+      lookUp(social.incoming.map((r) => r.from));
+      renderSocial();
+    });
+    watch(F.query(requests, F.where("from", "==", uid)), (snap) => {
+      social.outgoing = snap.docs.map((d) => d.data());
+      lookUp(social.outgoing.map((r) => r.to));
+      renderSocial();
+    });
+  }
+
+  // Follows each friend's profile and totals, so the leaderboard stays up to date.
+  function watchFriends() {
+    for (const [uid, stops] of social.friendWatch) {
+      if (social.friends.includes(uid)) continue;
+      stops.forEach((stop) => stop());
+      social.friendWatch.delete(uid);
+      social.cards.delete(uid);
+    }
+    for (const uid of social.friends) {
+      if (social.friendWatch.has(uid)) continue;
+      social.friendWatch.set(uid, [
+        fb.F.onSnapshot(ref("profiles", uid), (snap) => { if (snap.exists()) social.people.set(uid, snap.data()); renderSocial(); }, warn2),
+        fb.F.onSnapshot(ref("cards", uid), (snap) => { social.cards.set(uid, snap.exists() ? snap.data() : null); renderSocial(); }, warn2),
+      ]);
+    }
+  }
+
+  function lookUp(uids) {
+    for (const uid of uids) {
+      if (social.people.has(uid)) continue;
+      social.people.set(uid, null);
+      fb.F.getDoc(ref("profiles", uid))
+        .then((snap) => { social.people.set(uid, snap.exists() ? snap.data() : { username: "Unknown player" }); renderSocial(); })
+        .catch(warn2);
+    }
+  }
+
+  // Your totals for each game, worked out from the sessions in this browser.
+  function myStats() {
+    const games = state.games.filter((g) => g.sessions.length).slice(0, 50).map((g) => {
+      const s = statsFor(g);
+      return { name: g.name, kills: s.kills, deaths: s.deaths, hours: Math.round(s.hours * 100) / 100, sessions: s.count, best: +s.best };
+    });
+    const sum = (key) => games.reduce((n, g) => n + g[key], 0);
+    return { games, total: { kills: sum("kills"), deaths: sum("deaths"), hours: Math.round(sum("hours") * 100) / 100, sessions: sum("sessions"), best: Math.max(0, ...games.map((g) => g.best)) } };
+  }
+
+  // A friend's totals come from their browser, so only numbers and short names are used.
+  function cleanStats(stats) {
+    const n = (v) => (Number.isFinite(+v) && +v >= 0 ? +v : 0);
+    const line = (s) => ({ kills: n(s?.kills), deaths: n(s?.deaths), hours: n(s?.hours), sessions: n(s?.sessions), best: n(s?.best) });
+    const games = Array.isArray(stats?.games) ? stats.games.filter((g) => typeof g?.name === "string").slice(0, 50).map((g) => ({ name: g.name.slice(0, 60), ...line(g) })) : [];
+    return { total: line(stats?.total), games };
+  }
+
+  let publishTimer;
+  function publishSoon(delay = 1500) {
+    if (!social.user || !social.profile) return;
+    social.published = true;
+    clearTimeout(publishTimer);
+    const uid = social.user.uid;
+    publishTimer = setTimeout(() => {
+      fb.F.setDoc(ref("cards", uid), { stats: myStats(), updated: fb.F.serverTimestamp() }, { merge: true }).catch(warn2);
+    }, delay);
+  }
+
+  function renderSocial() {
+    renderFriendsButton();
+    if (!page) return;
+    const focused = document.activeElement?.id;
+    render();
+    if (focused && $(focused)) $(focused).focus();
+  }
+
+  function renderFriendsButton() {
+    const n = social.incoming.length;
+    $("friendsBadge").textContent = n;
+    $("friendsBadge").hidden = !n;
+    $("friendsButton").setAttribute("aria-label", n ? `Friends, ${plural(n, "friend request")}` : "Friends");
+    if (page) $("friendsButton").setAttribute("aria-current", "page");
+    else $("friendsButton").removeAttribute("aria-current");
+  }
+
+  function showPage(name, id = null) {
+    openId = null;
+    page = name;
+    playerId = id;
+    try { location.hash = name === "player" ? `player-${id}` : name; } catch {}
+    render();
+    window.scrollTo(0, 0);
+    view.querySelector("h2[tabindex]")?.focus({ preventScroll: true });
+  }
+
+  // ---------- Friends: profile pictures and socials ----------
+
+  const INK2 = "#0d1424";
+  const AVATARS = [
+    ["runner", "Runner", "#22d3ee", `<path d="M6 64l8-12h36l8 12z" fill="${INK2}"/><path d="M17 50V26l9-12h12l9 12v24l-6 4H23z" fill="${INK2}"/><path d="M19 28h26v8l-3 3H22l-3-3z" fill="#a3e635"/>`],
+    ["neko", "Neko", "#f43f5e", `<path d="M14 58V20l8-10 7 10h6l7-10 8 10v38z" fill="${INK2}"/><path d="M19 31l10 3v4l-10-2zM45 31l-10 3v4l10-2z" fill="#fcee0a"/><path d="M29 45h6l-3 4z" fill="#f43f5e"/>`],
+    ["unit", "Unit", "#a3e635", `<path d="M31 6h2v10h-2z" fill="${INK2}"/><path d="M27 3h10v5H27z" fill="#f43f5e"/><path d="M14 16h36v34H14z" fill="${INK2}"/><path d="M20 26h9v8h-9zM35 26h9v8h-9z" fill="#22d3ee"/><path d="M22 41h20v3H22z" fill="#a3e635"/><path d="M26 50h12v6H26zM10 64l4-8h36l4 8z" fill="${INK2}"/>`],
+    ["fox", "Fox", "#fcee0a", `<path d="M8 10l16 12h16l16-12-4 30-20 16-20-16z" fill="${INK2}"/><path d="M16 30l11 4-2 3-9-3zM48 30l-11 4 2 3 9-3z" fill="#f43f5e"/><path d="M29 46h6l-3 4z" fill="#fcee0a"/>`],
+    ["skull", "Skull", "#8b5cf6", `<path d="M14 40V24l10-12h16l10 12v16l-6 5v9H20v-9z" fill="${INK2}"/><path d="M19 27h10v10H19zM35 27h10v10H35zM30 41h4l-2 4zM25 48h2v6h-2zM31 48h2v6h-2zM37 48h2v6h-2z" fill="#8b5cf6"/><path d="M23 31h3v3h-3zM38 31h3v3h-3z" fill="#a3e635"/>`],
+    ["ghost", "Ghost", "#22325a", `<path d="M16 56V28c0-11 7-16 16-16s16 5 16 16v28l-6-5-5 5-5-5-5 5-5-5z" fill="#eef2f8"/><path d="M23 27h6v9h-6zM35 27h6v9h-6z" fill="${INK2}"/>`],
+    ["sight", "Sight", INK2, `<circle cx="32" cy="32" r="21" fill="none" stroke="#a3e635" stroke-width="5" pathLength="4" stroke-dasharray=".7 .3" stroke-dashoffset="-.15"/><circle cx="32" cy="32" r="11" fill="none" stroke="#22d3ee" stroke-width="4" pathLength="4" stroke-dasharray=".7 .3" stroke-dashoffset="-.15"/><path d="M32 4v14M32 46v14M4 32h14M46 32h14" stroke="#eef2f8" stroke-width="3"/><path d="M29 29h6v6h-6z" fill="#f43f5e"/>`],
+    ["punk", "Punk", "#22d3ee", `<path d="M22 24l3-16 4 10 3-14 3 14 4-10 3 16z" fill="#f43f5e"/><path d="M19 58V30l5-7h16l5 7v28z" fill="${INK2}"/><path d="M20 32h24v6l-2 2H22l-2-2z" fill="#fcee0a"/><path d="M8 64l8-8h32l8 8z" fill="${INK2}"/>`],
+    ["demon", "Demon", "#fcee0a", `<path d="M17 25L7 5l15 13zM47 25L57 5 42 18z" fill="${INK2}"/><path d="M15 20h34v22l-9 13H24l-9-13z" fill="${INK2}"/><path d="M19 29l10 3v3l-10-2zM45 29l-10 3v3l10-2z" fill="#f43f5e"/><path d="M25 45h14l-2 4h-10z" fill="#fcee0a"/>`],
+    ["optic", "Optic", "#8b5cf6", `<path d="M4 32l15-13h26l15 13-15 13H19z" fill="${INK2}"/><circle cx="32" cy="32" r="11" fill="#22d3ee"/><circle cx="32" cy="32" r="5" fill="${INK2}"/><path d="M35 25h4v4h-4z" fill="#eef2f8"/>`],
+    ["bolt", "Bolt", "#f43f5e", `<path d="M37 4L14 36h13l-5 24 26-34H34z" fill="${INK2}"/><path d="M34 11L20 32h11l-3 16 14-20H31z" fill="#fcee0a"/>`],
+    ["wolf", "Wolf", "#a3e635", `<path d="M11 6l13 13h16L53 6v28l-8 12-13 11-13-11-8-12z" fill="${INK2}"/><path d="M17 29l10 3v3l-10-2zM47 29l-10 3v3l10-2z" fill="#22d3ee"/><path d="M28 45h8l-4 5z" fill="#a3e635"/>`],
+  ];
+  const presetSrc = (id) => {
+    const [, , bg, body] = AVATARS.find((a) => a[0] === id) ?? AVATARS[0];
+    return `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="${bg}"/>${body}</svg>`)}`;
+  };
+  const UPLOAD_PATTERN = /^data:image\/(webp|jpeg|png);base64,[A-Za-z0-9+/=]+$/;
+  const avatarSrc = (avatar) => (avatar?.kind === "upload" && UPLOAD_PATTERN.test(avatar.data ?? "") ? avatar.data : presetSrc(avatar?.id));
+  const avatarImg = (profile, size = "") => `<img class="avatar ${size}" src="${esc(avatarSrc(profile?.avatar))}" alt="">`;
+  const nameOf = (profile) => (typeof profile?.username === "string" ? profile.username : "Player");
+
+  // A square, small copy of an uploaded picture, so it fits in the profile.
+  async function shrinkImage(file) {
+    const url = URL.createObjectURL(file);
+    try {
+      const img = new Image();
+      img.src = url;
+      await img.decode();
+      const canvas = document.createElement("canvas");
+      canvas.width = canvas.height = 160;
+      const ctx = canvas.getContext("2d");
+      ctx.fillStyle = "#151f38";
+      ctx.fillRect(0, 0, 160, 160);
+      const side = Math.min(img.naturalWidth, img.naturalHeight);
+      ctx.drawImage(img, (img.naturalWidth - side) / 2, (img.naturalHeight - side) / 2, side, side, 0, 0, 160, 160);
+      const webp = canvas.toDataURL("image/webp", 0.85);
+      return webp.startsWith("data:image/webp") ? webp : canvas.toDataURL("image/jpeg", 0.85);
+    } finally {
+      URL.revokeObjectURL(url);
+    }
+  }
+
+  // Each network: how to check what was typed, and where it links.
+  const SOCIALS = {
+    steam: {
+      label: "Steam", color: "#22d3ee", hint: "Steam profile link or ID",
+      error: "Enter your Steam profile link, like steamcommunity.com/id/yourname, or just your Steam ID.",
+      clean(v) {
+        const m = v.match(/^(?:https?:\/\/)?(?:www\.)?steamcommunity\.com\/(id|profiles)\/([A-Za-z0-9_-]{2,64})\/?$/i);
+        if (m) return `https://steamcommunity.com/${m[1].toLowerCase()}/${m[2]}`;
+        if (/^7656\d{13}$/.test(v)) return `https://steamcommunity.com/profiles/${v}`;
+        return /^[A-Za-z0-9_-]{2,64}$/.test(v) ? `https://steamcommunity.com/id/${v}` : null;
+      },
+      link: (v) => v,
+      show: (v) => v.split("/").pop(),
+    },
+    xbox: {
+      label: "Xbox", color: "#a3e635", hint: "Xbox gamertag",
+      error: "Enter your Xbox gamertag: up to 16 letters, numbers or spaces.",
+      clean: (v) => (/^[A-Za-z0-9 ]{1,16}(#\d{1,4})?$/.test(v) && v.trim() ? v.trim() : null),
+      link: (v) => `https://account.xbox.com/profile?gamertag=${encodeURIComponent(v)}`,
+      show: (v) => v,
+    },
+    playstation: {
+      label: "PlayStation", color: "#7cb8ff", hint: "PlayStation online ID",
+      error: "Enter your PlayStation online ID: 3 to 16 letters, numbers, hyphens or underscores, starting with a letter.",
+      clean: (v) => (/^[A-Za-z][A-Za-z0-9_-]{2,15}$/.test(v) ? v : null),
+      link: (v) => `https://profile.playstation.com/${encodeURIComponent(v)}`,
+      show: (v) => v,
+    },
+    discord: {
+      label: "Discord", color: "#b69cff", hint: "Discord username",
+      error: "Enter your Discord username, like yourname or your.name.",
+      clean: (v) => (/^[A-Za-z0-9_.]{2,32}(#\d{4})?$/.test(v) ? v : null),
+      link: null, // Discord has no profile link for a username, so it's copied instead.
+      show: (v) => v,
+    },
+  };
+
+  function socialsHtml(socials) {
+    const links = Object.entries(SOCIALS).flatMap(([key, net]) => {
+      const raw = socials?.[key];
+      const value = typeof raw === "string" ? net.clean(raw) : null;
+      if (!value) return [];
+      const inner = `<b>${net.label}</b><span>${esc(net.show(value))}</span>`;
+      return net.link
+        ? `<a class="social" style="--c:${net.color}" href="${esc(net.link(value))}" target="_blank" rel="noopener noreferrer">${inner}</a>`
+        : `<button class="social" style="--c:${net.color}" type="button" data-copy="${esc(value)}" aria-label="Copy ${net.label} username ${esc(value)}">${inner}</button>`;
+    });
+    return links.length ? `<div class="socials">${links.join("")}</div>` : "";
+  }
+
+  // ---------- Friends: screens ----------
+
+  // While friends can't be used yet, returns what to show instead.
+  function socialGate() {
+    const panel = (title, text, actions = "") => `
+      <section class="empty"><h2 tabindex="-1">${title}</h2><p class="muted">${text}</p>${actions ? `<div class="empty-actions">${actions}</div>` : ""}</section>`;
+    if (social.status === "off") return panel("Friends are almost ready", "To make profiles and add friends, this site needs a free online database. Once it's set up, you'll be able to sign in here.");
+    startSocial();
+    if (social.status === "failed") return panel("Friends couldn't load", "Check your internet connection, then refresh the page.");
+    if (social.status !== "ready" || !social.authKnown) return panel("Friends", "Loading…");
+    if (!social.user) return panel("Play with friends", "Make a profile, add your friends and see who's the best. Your sessions stay in this browser: friends only see your totals for each game.", `<button class="btn btn-main" type="button" data-sign-in>Sign in with Google</button>`);
+    if (social.error) return panel("Friends couldn't load", social.error === "rules"
+      ? "The online database turned the request down. If you run this site, check that its rules were published in the setup steps."
+      : "Check your internet connection, then refresh the page.", `<button class="btn" type="button" data-sign-out>Sign out</button>`);
+    if (social.profile === undefined) return panel("Friends", "Loading your profile…");
+    if (social.profile === null) return panel("Make your profile", "Pick a username so your friends can find you, and a profile picture.", `<button class="btn btn-main" type="button" data-edit-profile>Make profile</button><button class="btn" type="button" data-sign-out>Sign out</button>`);
+    return "";
+  }
+
+  function players() {
+    const list = [];
+    if (social.profile) list.push({ uid: social.user.uid, me: true, profile: social.profile, stats: myStats(), socials: social.card?.socials });
+    for (const uid of social.friends) {
+      const profile = social.people.get(uid);
+      const card = social.cards.get(uid);
+      if (profile && card) list.push({ uid, profile, stats: cleanStats(card.stats), socials: card.socials });
+    }
+    return list;
+  }
+
+  const METRICS = [
+    ["kd", "K/D", (s) => ratio(s.kills, s.deaths), (v) => v.toFixed(2)],
+    ["kills", "Kills", (s) => s.kills, (v) => v.toLocaleString()],
+    ["hours", "Hours played", (s) => s.hours, showHours],
+    ["best", "Best session K/D", (s) => s.best, (v) => v.toFixed(2)],
+    ["sessions", "Sessions", (s) => s.sessions, (v) => v.toLocaleString()],
+  ];
+  let boardMetric = "kd";
+  let boardGame = "";
+
+  function boardHtml(list) {
+    const games = new Map();
+    for (const p of list) for (const g of p.stats.games) {
+      const key = g.name.toLowerCase();
+      games.set(key, { name: games.get(key)?.name ?? g.name, count: (games.get(key)?.count ?? 0) + 1 });
+    }
+    if (boardGame && !games.has(boardGame)) boardGame = "";
+    const [, , get, show] = METRICS.find((m) => m[0] === boardMetric);
+    const rows = list
+      .map((p) => ({ p, s: boardGame ? p.stats.games.find((g) => g.name.toLowerCase() === boardGame) : p.stats.total }))
+      .filter((r) => r.s && r.s.sessions > 0)
+      .map((r) => ({ ...r, v: get(r.s) }))
+      .sort((a, b) => b.v - a.v || (b.p.me ? 1 : 0) - (a.p.me ? 1 : 0));
+    const top = rows[0]?.v || 0;
+    let place = 0;
+    const gameOptions = [...games].sort((a, b) => b[1].count - a[1].count || a[1].name.localeCompare(b[1].name));
+    return `
+      <div class="board-tools">
+        <label class="field"><span>Stat</span><select id="boardMetric">${METRICS.map(([key, label]) => `<option value="${key}"${key === boardMetric ? " selected" : ""}>${label}</option>`).join("")}</select></label>
+        <label class="field"><span>Game</span><select id="boardGame"><option value="">All games</option>${gameOptions.map(([key, g]) => `<option value="${esc(key)}"${key === boardGame ? " selected" : ""}>${esc(g.name)} (${plural(g.count, "player")})</option>`).join("")}</select></label>
+      </div>
+      ${rows.length ? `<ol class="board">${rows.map((r, i) => {
+        if (i === 0 || r.v !== rows[i - 1].v) place = i + 1;
+        return `
+          <li class="${r.p.me ? "me" : ""}">
+            <span class="place" aria-label="Place ${place}">${place}</span>
+            ${avatarImg(r.p.profile)}
+            <span class="who"><b>${esc(nameOf(r.p.profile))}</b><small class="label">${place === 1 ? `<span class="chip">Best</span>` : ""}${r.p.me ? "You" : plural(r.s.sessions, "session")}</small></span>
+            <span class="value score">${show(r.v)}</span>
+            <i style="width:${top ? Math.max(1, (r.v / top) * 100) : 100}%"></i>
+          </li>`;
+      }).join("")}</ol>` : `<p class="muted">No one has logged a session${boardGame ? " in this game" : ""} yet.</p>`}
+      ${list.length < 2 ? `<p class="muted hint">Add friends to see who's the best.</p>` : ""}`;
+  }
+
+  function renderFriends() {
+    const gate = socialGate();
+    if (gate) { view.innerHTML = gate; return; }
+    const me = social.profile;
+    const list = players();
+    const friends = social.friends.map((uid) => ({ uid, profile: social.people.get(uid), card: social.cards.get(uid) }));
+    const requestRow = (uid, actions, note) => {
+      const person = social.people.get(uid);
+      return `<div class="request">${avatarImg(person)}<span><b>${esc(person ? nameOf(person) : "Loading…")}</b><small>${note}</small></span><div class="actions">${actions}</div></div>`;
+    };
+    view.innerHTML = `
+      <div class="profile-card">
+        ${avatarImg(me, "big")}
+        <div>
+          <span class="label">Your profile</span>
+          <h2 tabindex="-1">${esc(nameOf(me))}</h2>
+          ${socialsHtml(social.card?.socials) || `<p class="muted socials-note">Add your Steam, Xbox, PlayStation or Discord so friends can find you there.</p>`}
+        </div>
+        <div class="actions">
+          <button class="btn" type="button" data-edit-profile>Edit profile</button>
+          <button class="btn" type="button" data-sign-out>Sign out</button>
+        </div>
+      </div>
+      ${social.incoming.length || social.outgoing.length ? `
+        <section class="block">
+          <h3>Friend requests</h3>
+          <div class="requests">
+            ${social.incoming.map((r) => requestRow(r.from, `<button class="btn btn-main" type="button" data-accept="${esc(r.from)}">Accept</button><button class="btn" type="button" data-decline="${esc(r.from)}">Decline</button>`, "Wants to be friends")).join("")}
+            ${social.outgoing.map((r) => requestRow(r.to, `<button class="btn" type="button" data-cancel-request="${esc(r.to)}">Cancel</button>`, "Request sent")).join("")}
+          </div>
+        </section>` : ""}
+      <section class="block">
+        <h3>Who's the best</h3>
+        ${boardHtml(list)}
+      </section>
+      <section class="block">
+        <div class="section-head"><h3>Your friends${friends.length ? ` (${friends.length})` : ""}</h3><button class="btn btn-main" type="button" data-add-friend>Add friend</button></div>
+        ${friends.length ? `<div class="people">${friends.map(({ uid, profile, card }) => {
+          const t = cleanStats(card?.stats).total;
+          return `
+            <a class="person" href="#player-${esc(uid)}" data-player="${esc(uid)}">
+              ${avatarImg(profile)}
+              <span><b>${esc(profile ? nameOf(profile) : "Loading…")}</b><small>${t.sessions ? `${kd(t.kills, t.deaths)} K/D · ${hoursText(t.hours)}` : "No sessions yet"}</small></span>
+            </a>`;
+        }).join("")}</div>` : `<p class="muted">No friends yet. Add one with their username: yours is <b>${esc(nameOf(me))}</b>.</p>`}
+      </section>`;
+  }
+
+  function renderPlayer(uid) {
+    const gate = socialGate();
+    if (gate) { view.innerHTML = gate; return; }
+    const list = players();
+    const me = list.find((p) => p.me);
+    const them = list.find((p) => p.uid === uid && !p.me);
+    const back = `<a class="back" href="#friends" data-page="friends">Back to friends</a>`;
+    if (!them) {
+      const loading = social.friends.includes(uid);
+      view.innerHTML = `${back}<section class="empty"><h2 tabindex="-1">${loading ? "Loading…" : "Player not found"}</h2>${loading ? "" : `<p class="muted">This player isn't on your friends list.</p>`}</section>`;
+      return;
+    }
+    const name = nameOf(them.profile);
+    const cell = (v, other, show, better) => `<td${better && v > other ? ` class="win"` : ""}>${show(v)}${better && v > other ? `<span class="sr"> (ahead)</span>` : ""}</td>`;
+    const rows = [
+      ["K/D", (s) => ratio(s.kills, s.deaths), (v) => v.toFixed(2), true],
+      ["Kills", (s) => s.kills, (v) => v.toLocaleString(), true],
+      ["Deaths", (s) => s.deaths, (v) => v.toLocaleString(), false],
+      ["Hours played", (s) => s.hours, showHours, true],
+      ["Sessions", (s) => s.sessions, (v) => v.toLocaleString(), true],
+      ["Best session", (s) => s.best, (v) => v.toFixed(2), true],
+    ];
+    const common = them.stats.games
+      .map((g) => ({ them: g, me: me.stats.games.find((x) => x.name.toLowerCase() === g.name.toLowerCase()) }))
+      .filter((x) => x.me);
+    const kdOf = (s) => ratio(s.kills, s.deaths);
+    const head = `<thead><tr><th scope="col">Stat</th><th scope="col">You</th><th scope="col">${esc(name)}</th></tr></thead>`;
+    view.innerHTML = `
+      ${back}
+      <div class="player-head">
+        ${avatarImg(them.profile, "big")}
+        <div>
+          <span class="label">Friend</span>
+          <h2 tabindex="-1">${esc(name)}</h2>
+          ${socialsHtml(them.socials)}
+        </div>
+        <button class="btn btn-danger" type="button" data-remove-friend="${esc(uid)}">Remove friend</button>
+      </div>
+      <section class="block">
+        <h3>You vs ${esc(name)}</h3>
+        <table class="compare">${head}<tbody>${rows.map(([label, get, show, better]) => {
+          const a = get(me.stats.total);
+          const b = get(them.stats.total);
+          return `<tr><th scope="row">${label}</th>${cell(a, b, show, better)}${cell(b, a, show, better)}</tr>`;
+        }).join("")}</tbody></table>
+      </section>
+      ${common.length ? `
+        <section class="block">
+          <h3>K/D in games you both play</h3>
+          <table class="compare"><thead><tr><th scope="col">Game</th><th scope="col">You</th><th scope="col">${esc(name)}</th></tr></thead><tbody>${common.map((x) => {
+            const a = kdOf(x.me);
+            const b = kdOf(x.them);
+            return `<tr><th scope="row">${esc(x.them.name)}</th>${cell(a, b, (v) => v.toFixed(2), true)}${cell(b, a, (v) => v.toFixed(2), true)}</tr>`;
+          }).join("")}</tbody></table>
+        </section>` : ""}
+      <section class="block">
+        <h3>${esc(name)}'s games</h3>
+        ${them.stats.games.length ? `<table class="compare"><thead><tr><th scope="col">Game</th><th scope="col">Hours</th><th scope="col">Kills</th><th scope="col">Deaths</th><th scope="col">K/D</th></tr></thead><tbody>${them.stats.games.map((g) => `
+          <tr><th scope="row">${esc(g.name)}</th><td>${showHours(g.hours)}</td><td>${g.kills.toLocaleString()}</td><td>${g.deaths.toLocaleString()}</td><td>${kdOf(g).toFixed(2)}</td></tr>`).join("")}</tbody></table>` : `<p class="muted">${esc(name)} hasn't logged any sessions yet.</p>`}
+      </section>`;
+  }
+
+  view.addEventListener("change", (e) => {
+    if (e.target.id === "boardMetric") boardMetric = e.target.value;
+    else if (e.target.id === "boardGame") boardGame = e.target.value;
+    else return;
+    const id = e.target.id;
+    render();
+    $(id)?.focus();
+  });
+
+  // ---------- Friends: actions ----------
+
+  async function signIn() {
+    const provider = new fb.A.GoogleAuthProvider();
+    try {
+      await fb.A.signInWithPopup(fb.auth, provider);
+    } catch (e) {
+      if (e.code === "auth/popup-blocked") return fb.A.signInWithRedirect(fb.auth, provider);
+      if (e.code === "auth/unauthorized-domain") toast("Sign-in isn't switched on for this website yet");
+      else if (!["auth/popup-closed-by-user", "auth/cancelled-popup-request"].includes(e.code)) toast("Couldn't sign in. Try again.");
+    }
+  }
+
+  function editProfile() {
+    const me = social.profile;
+    const socials = social.card?.socials ?? {};
+    let upload = me?.avatar?.kind === "upload" && UPLOAD_PATTERN.test(me.avatar.data ?? "") ? me.avatar.data : "";
+    const current = upload ? "upload" : me?.avatar?.id ?? AVATARS[0][0];
+    const uploadPick = () => `<label class="avatar-pick"${upload ? "" : " hidden"}><input type="radio" name="avatar" value="upload"${current === "upload" ? " checked" : ""} aria-label="Your picture"><span><img src="${esc(upload)}" alt=""></span></label>`;
+    openDialog({
+      title: me ? "Edit profile" : "Make your profile",
+      wide: true,
+      body: `
+        <label class="field"><span>Username</span><input type="text" name="username" maxlength="20" autocomplete="off" spellcheck="false" value="${esc(me?.username ?? "")}"></label>
+        <p class="form-note">3 to 20 letters, numbers or underscores. Friends add you with this.</p>
+        <fieldset class="avatars">
+          <legend class="label">Profile picture</legend>
+          ${uploadPick()}
+          ${AVATARS.map(([id, label]) => `<label class="avatar-pick"><input type="radio" name="avatar" value="${id}"${id === current ? " checked" : ""} aria-label="${label}"><span><img src="${esc(presetSrc(id))}" alt=""></span></label>`).join("")}
+        </fieldset>
+        <label class="btn upload">Upload your own picture<input class="sr" type="file" name="file" accept="image/*"></label>
+        <fieldset class="socials-form">
+          <legend class="label">Your socials (optional)</legend>
+          ${Object.entries(SOCIALS).map(([key, net]) => `
+            <label class="field"><span>${net.hint}</span><input type="text" name="${key}" maxlength="100" autocomplete="off" spellcheck="false" value="${esc(socials[key] ?? "")}"></label>`).join("")}
+        </fieldset>
+        <p class="form-note">Anyone signed in can see your username and picture. Only your friends see your socials and stats.</p>`,
+      action: me ? "Save profile" : "Make profile",
+      onSubmit: (f) => saveProfile(f, upload),
+    });
+    const form = dialog.querySelector("form");
+    form.elements.file.addEventListener("change", async () => {
+      const file = form.elements.file.files[0];
+      if (!file) return;
+      const error = form.querySelector(".error");
+      if (!file.type.startsWith("image/")) { error.textContent = "Pick a picture file, like a JPG or PNG."; return; }
+      try {
+        upload = await shrinkImage(file);
+      } catch {
+        error.textContent = "That picture couldn't be opened. Try another one.";
+        return;
+      }
+      error.textContent = "";
+      const pick = form.querySelector('[value="upload"]').closest(".avatar-pick");
+      pick.hidden = false;
+      pick.querySelector("img").src = upload;
+      pick.querySelector("input").checked = true;
+    });
+  }
+
+  async function saveProfile(f, upload) {
+    const username = f.username.value.trim();
+    if (!/^[A-Za-z0-9_]{3,20}$/.test(username)) return "Pick a username of 3 to 20 letters, numbers or underscores.";
+    const socials = {};
+    for (const [key, net] of Object.entries(SOCIALS)) {
+      const value = f[key].value.trim();
+      if (!value) continue;
+      const clean = net.clean(value);
+      if (!clean) { f[key].focus(); return net.error; }
+      socials[key] = clean;
+    }
+    const choice = f.avatar.value;
+    const avatar = choice === "upload" && upload ? { kind: "upload", data: upload } : { kind: "preset", id: choice === "upload" ? AVATARS[0][0] : choice };
+    const { F } = fb;
+    const uid = social.user.uid;
+    const lower = username.toLowerCase();
+    const old = social.profile?.usernameLower;
+    const batch = F.writeBatch(fb.db);
+    try {
+      if (lower !== old) {
+        const taken = await F.getDoc(ref("usernames", lower));
+        if (taken.exists() && taken.data().uid !== uid) return `${username} is taken. Try another username.`;
+        if (!taken.exists()) batch.set(ref("usernames", lower), { uid });
+        if (old) batch.delete(ref("usernames", old));
+      }
+      batch.set(ref("profiles", uid), { username, usernameLower: lower, avatar, created: social.profile?.created ?? F.serverTimestamp() });
+      batch.set(ref("cards", uid), { socials, stats: myStats(), updated: F.serverTimestamp() });
+      await batch.commit();
+    } catch (e) {
+      console.warn(e);
+      return e.code === "permission-denied" ? `${username} is taken, or couldn't be saved. Try another username.` : "Your profile couldn't be saved. Check your connection and try again.";
+    }
+    toast(old ? "Profile saved" : `Welcome, ${username}`);
+  }
+
+  function addFriend() {
+    openDialog({
+      title: "Add a friend",
+      body: `
+        <label class="field"><span>Their username</span><input type="text" name="username" maxlength="20" autocomplete="off" spellcheck="false"></label>
+        <p class="form-note">Ask your friend for the username on their profile. Yours is ${esc(nameOf(social.profile))}.</p>`,
+      action: "Send request",
+      onSubmit: (f) => sendRequest(f.username.value.trim()),
+    });
+  }
+
+  async function sendRequest(name) {
+    if (!name) return "Enter your friend's username.";
+    const missing = `No player is called ${name}. Check the spelling.`;
+    if (!/^[A-Za-z0-9_]{3,20}$/.test(name)) return missing;
+    const { F } = fb;
+    const me = social.user.uid;
+    try {
+      const found = await F.getDoc(ref("usernames", name.toLowerCase()));
+      if (!found.exists()) return missing;
+      const to = found.data().uid;
+      if (to === me) return "That's your own username.";
+      const person = (await F.getDoc(ref("profiles", to))).data();
+      const shown = nameOf(person);
+      if (person) social.people.set(to, person);
+      if (social.friends.includes(to)) return `You're already friends with ${shown}.`;
+      if (social.outgoing.some((r) => r.to === to)) return `You've already sent ${shown} a request.`;
+      if (social.incoming.some((r) => r.from === to)) return acceptRequest(to);
+      await F.setDoc(ref("requests", `${me}_${to}`), { from: me, to, created: F.serverTimestamp() });
+      toast(`Friend request sent to ${shown}`);
+    } catch (e) {
+      console.warn(e);
+      return "The request couldn't be sent. Check your connection and try again.";
+    }
+  }
+
+  async function acceptRequest(from) {
+    const { F } = fb;
+    const me = social.user.uid;
+    const batch = F.writeBatch(fb.db);
+    batch.set(ref("profiles", me, "friends", from), { since: F.serverTimestamp() });
+    batch.set(ref("profiles", from, "friends", me), { since: F.serverTimestamp() });
+    batch.delete(ref("requests", `${from}_${me}`));
+    if (social.outgoing.some((r) => r.to === from)) batch.delete(ref("requests", `${me}_${from}`));
+    try {
+      await batch.commit();
+      toast(`You and ${nameOf(social.people.get(from))} are now friends`);
+    } catch (e) {
+      console.warn(e);
+      toast("Couldn't accept the request. Try again.");
+    }
+  }
+
+  function dropRequest(id, message) {
+    fb.F.deleteDoc(ref("requests", id)).then(() => toast(message), (e) => { console.warn(e); toast("Something went wrong. Try again."); });
+  }
+
+  function removeFriend(uid) {
+    const name = nameOf(social.people.get(uid));
+    openDialog({
+      title: `Remove ${name}?`,
+      body: `<p>You'll stop seeing each other's stats. You can send a new friend request later.</p>`,
+      action: "Remove friend", danger: true,
+      onSubmit: async () => {
+        const batch = fb.F.writeBatch(fb.db);
+        batch.delete(ref("profiles", social.user.uid, "friends", uid));
+        batch.delete(ref("profiles", uid, "friends", social.user.uid));
+        try { await batch.commit(); } catch (e) { console.warn(e); return "Couldn't remove this friend. Try again."; }
+        showPage("friends");
+        toast(`${name} removed`);
+      },
+    });
+  }
+
+  // Returns true when the click was for the friends screens.
+  function socialClick(data) {
+    if ("page" in data) return showPage(data.page), true;
+    if ("player" in data) return showPage("player", data.player), true;
+    if ("copy" in data) {
+      const done = () => toast(`Copied ${data.copy}`);
+      navigator.clipboard?.writeText(data.copy).then(done, () => toast(data.copy)) ?? toast(data.copy);
+      return true;
+    }
+    if (!fb) return "signIn" in data || "signOut" in data || "editProfile" in data || "addFriend" in data || "accept" in data || "decline" in data || "cancelRequest" in data || "removeFriend" in data;
+    if ("signIn" in data) return signIn(), true;
+    if ("signOut" in data) return fb.A.signOut(fb.auth), true;
+    if ("editProfile" in data) return editProfile(), true;
+    if ("addFriend" in data) return addFriend(), true;
+    if ("accept" in data) return acceptRequest(data.accept), true;
+    if ("decline" in data) return dropRequest(`${data.decline}_${social.user.uid}`, "Request declined"), true;
+    if ("cancelRequest" in data) return dropRequest(`${social.user.uid}_${data.cancelRequest}`, "Request cancelled"), true;
+    if ("removeFriend" in data) return removeFriend(data.removeFriend), true;
+    return false;
+  }
+
+  // ---------- Year recap ----------
+  // Everything here is worked out from the saved sessions, so nothing extra is stored.
+
+  const recap = $("recap");
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  const INK = "#0d1424";
+  const GAME_COLORS = ["#22d3ee", "#a3e635", "#f43f5e", "#8b5cf6"];
+  const OTHER_COLOR = "#8494a8";
+  const MAX_FIGURES = 12000; // above this, each figure stands for several kills
+
+  let recapYear = null; // the year picked on the home screen
+  let show = null; // the recap that is playing
+
+  function yearsWithKills() {
+    const years = new Set();
+    for (const g of state.games) for (const s of g.sessions) if (s.kills > 0) years.add(s.date.slice(0, 4));
+    return [...years].sort().reverse();
+  }
+
+  function yearStats(year) {
+    const sessions = state.games
+      .flatMap((game) => game.sessions.filter((s) => s.date.startsWith(year)).map((s) => ({ ...s, game: game.name, gameId: game.id })))
+      .sort(oldestFirst);
+    const months = Array(12).fill(0);
+    const byGame = new Map();
+    let kills = 0;
+    let deaths = 0;
+    let best = null;
+    for (const s of sessions) {
+      kills += s.kills;
+      deaths += s.deaths;
+      months[+s.date.slice(5, 7) - 1] += s.kills;
+      byGame.set(s.gameId, { id: s.gameId, name: s.game, kills: (byGame.get(s.gameId)?.kills ?? 0) + s.kills });
+      const r = ratio(s.kills, s.deaths);
+      if (!best || r > best.ratio || (r === best.ratio && s.kills > best.kills)) best = { ...s, ratio: r };
+    }
+    const games = [...byGame.values()].filter((g) => g.kills > 0).sort((a, b) => b.kills - a.kills);
+    games.forEach((g, i) => { g.color = GAME_COLORS[i] ?? OTHER_COLOR; });
+    const topMonth = months.indexOf(Math.max(...months));
+    // Hours played in each game this year, most first.
+    const hoursByGame = new Map();
+    for (const s of sessions) if (s.hours) hoursByGame.set(s.gameId, { name: s.game, hours: (hoursByGame.get(s.gameId)?.hours ?? 0) + s.hours });
+    const timeGames = [...hoursByGame.values()].sort((a, b) => b.hours - a.hours);
+    const hours = hoursOf(sessions);
+    return { year, sessions, kills, deaths, months, topMonth, games, best, hours, timeGames };
+  }
+
+  const monthName = (i, style = "long") => new Date(2026, i, 1).toLocaleDateString("en-GB", { month: style });
+
+  function promoHtml() {
+    const years = yearsWithKills();
+    if (!years.length) return "";
+    if (!years.includes(recapYear)) recapYear = years[0];
+    const { kills } = yearStats(recapYear);
+    const soFar = recapYear === today().slice(0, 4) ? " so far" : "";
+    return `
+      <section class="promo">
+        ${ringsSvg("#22325a", "#22325a")}
+        <div>
+          <h2>${recapYear} recap</h2>
+          <p>${plural(kills, "player")} taken out${soFar}. See every one of them.</p>
+        </div>
+        <div class="promo-actions">
+          ${years.length > 1 ? `<select id="recapYear" aria-label="Recap year">${years.map((y) => `<option${y === recapYear ? " selected" : ""}>${y}</option>`).join("")}</select>` : ""}
+          <button class="btn btn-main" type="button" data-recap>Play recap</button>
+        </div>
+      </section>`;
+  }
+
+  view.addEventListener("change", (e) => {
+    if (e.target.id !== "recapYear") return;
+    recapYear = e.target.value;
+    renderGames();
+    $("recapYear").focus();
+  });
+
+  // The logo's broken rings, used as artwork behind the slides.
+  function ringsSvg(stroke, tick, gradientId) {
+    const ring = (r, w, turn) => `<circle r="${r}" fill="none" stroke="${stroke}" stroke-width="${w}" stroke-linecap="round" pathLength="4" stroke-dasharray=".68 .32" stroke-dashoffset="${turn}"/>`;
+    const ticks = Array.from({ length: 24 }, (_, i) => (i % 6 ? `<path d="M0-71V-75" transform="rotate(${i * 15})"/>` : "")).join("");
+    return `
+      <svg class="rings" viewBox="-100 -100 200 200" aria-hidden="true">
+        ${gradientId ? `<defs><linearGradient id="${gradientId}"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a3e635"/></linearGradient></defs>` : ""}
+        <g>${ring(90, 8, -0.16)}<g stroke="${tick}" stroke-width="1.6" stroke-linecap="round">${ticks}</g></g>
+        <g>${ring(54, 5, -0.16)}</g>
+      </svg>`;
+  }
+
+  // ---------- Recap: one figure for every player taken out ----------
+
+  // Returns the colour of each figure, in the order the kills happened.
+  function crowdColors(stats, limit = MAX_FIGURES) {
+    const per = Math.ceil(stats.kills / limit);
+    const color = Object.fromEntries(stats.games.map((g) => [g.id, g.color]));
+    const colors = [];
+    let seen = 0;
+    for (const s of stats.sessions) {
+      seen += s.kills;
+      while (colors.length * per < seen) colors.push(color[s.gameId]);
+    }
+    return { colors, per };
+  }
+
+  // Finds the biggest figure size that fits them all in the box.
+  function crowdGrid(count, box) {
+    let h = Math.min(box.h, 120);
+    while (h > 1 && Math.floor(box.w / (h * 0.62)) * Math.floor(box.h / h) < count) h *= 0.985;
+    const w = h * 0.62;
+    const cols = Math.max(1, Math.floor(box.w / w));
+    const rows = Math.ceil(count / cols);
+    return { w, h, cols, left: box.x + (box.w - Math.min(cols, count) * w) / 2, top: box.y + (box.h - rows * h) / 2 };
+  }
+
+  function drawFigures(ctx, grid, from, to, colorOf) {
+    const { w, h, cols, left, top } = grid;
+    for (let i = from; i < to; i++) {
+      const cx = left + ((i % cols) + 0.5) * w;
+      const y = top + Math.floor(i / cols) * h;
+      ctx.fillStyle = colorOf(i);
+      ctx.beginPath();
+      ctx.arc(cx, y + h * 0.24, h * 0.16, 0, Math.PI * 2);
+      ctx.moveTo(cx - w * 0.4, y + h * 0.92);
+      ctx.arc(cx, y + h * 0.69, w * 0.4, Math.PI, 0);
+      ctx.lineTo(cx + w * 0.4, y + h * 0.92);
+      ctx.closePath();
+      ctx.fill();
+    }
+  }
+
+  // ---------- Recap: slides ----------
+
+  const fitLine = (text, max, delay = 0.35) => `<span class="fit${/\d,\d/.test(text) ? " comma" : ""}" data-max="${max}" style="--d:${delay}s">${esc(text)}</span>`;
+
+  // Breaks a long game name over a few lines, so it stays big.
+  function nameLines(name) {
+    const target = Math.max(12, Math.ceil(name.length / 4));
+    const lines = [""];
+    for (const word of name.split(/\s+/)) {
+      const line = lines.at(-1);
+      if (line && (line + " " + word).length > target) lines.push(word);
+      else lines[lines.length - 1] = line ? `${line} ${word}` : word;
+    }
+    return lines;
+  }
+
+  function buildSlides(st) {
+    const slides = [];
+    const killsText = st.kills.toLocaleString();
+    const topGame = st.games[0];
+    const share = Math.round((topGame.kills / st.kills) * 100);
+    const { colors, per } = crowdColors(st);
+
+    slides.push({
+      name: "intro", bg: INK, ink: "#fff", time: 4500,
+      say: `Your ${st.year} recap. ${plural(st.sessions.length, "session")} across ${plural(st.games.length, "game")}.`,
+      html: `
+        ${ringsSvg("#1b2a45", "#1b2a45")}
+        <div class="col"><div class="inner">
+          <img src="${$("logo").src}" alt="">
+          ${fitLine(st.year, 40, 0.5)}
+          ${fitLine("Your year in kills", 14, 0.7)}
+          <p class="late" style="--d:1.2s">${plural(st.sessions.length, "session")} in ${plural(st.games.length, "game")}</p>
+        </div></div>`,
+    });
+
+    slides.push({
+      name: "total", bg: "#a3e635", ink: INK, time: 6000,
+      say: `You took out ${plural(st.kills, "player")}.`,
+      html: `
+        ${ringsSvg("#92d426", "#92d426")}
+        <div class="col"><div class="inner">
+          ${fitLine("You took out", 18, 0.3)}
+          <span class="fit${st.kills > 999 ? " comma" : ""}" data-max="62" data-fit="${killsText.replace(/\d/g, "0")}" style="--d:.45s" data-count>${killsText}</span>
+          ${fitLine(st.kills === 1 ? "player" : "players", 30, 0.6)}
+          ${st.kills >= 10 ? `<p class="late" style="--d:2.2s">That's ${plural(Math.floor(st.kills / 5), "full team")} of five.</p>` : ""}
+        </div></div>`,
+      frame(el, ms) {
+        const t = Math.min(1, Math.max(0, (ms - 450) / 1700));
+        el.querySelector("[data-count]").textContent = Math.round(st.kills * (1 - (1 - t) ** 4)).toLocaleString();
+      },
+    });
+
+    const others = st.games.slice(GAME_COLORS.length);
+    const key = st.games.slice(0, GAME_COLORS.length).map((g) => [g.color, g.name, g.kills]);
+    if (others.length) key.push([OTHER_COLOR, plural(others.length, "other game"), others.reduce((n, g) => n + g.kills, 0)]);
+    slides.push({
+      name: "crowd", bg: INK, ink: "#fff", time: 8500,
+      say: `Every player you took out, by game: ${key.map(([, name, n]) => `${name} ${n}`).join(", ")}.`,
+      html: `
+        <canvas></canvas>
+        <div class="col">
+          <div class="inner">${fitLine(st.kills === 1 ? "Here they are" : "Here they all are", 15, 0.3)}</div>
+          <div class="foot">
+            <ul class="key">${key.map(([c, name, n]) => `<li><i style="background:${c}"></i><span>${esc(name)} ${n.toLocaleString()}</span></li>`).join("")}</ul>
+            ${per > 1 ? `<p style="font-size:1rem;margin-top:8px">Each figure is ${per} players.</p>` : ""}
+          </div>
+        </div>`,
+      layout(el) {
+        const canvas = el.querySelector("canvas");
+        const W = el.clientWidth;
+        const H = el.clientHeight;
+        const scale = Math.min(2, window.devicePixelRatio || 1);
+        canvas.width = W * scale;
+        canvas.height = H * scale;
+        canvas.style.width = `${W}px`;
+        canvas.style.height = `${H}px`;
+        this.ctx = canvas.getContext("2d");
+        this.ctx.scale(scale, scale);
+        const y = el.querySelector(".inner").getBoundingClientRect().bottom + 22;
+        const bottom = el.querySelector(".foot").getBoundingClientRect().top - 22;
+        const side = Math.max(16, W * 0.04);
+        this.grid = crowdGrid(colors.length, { x: side, y, w: W - side * 2, h: Math.max(60, bottom - y) });
+        this.arrived = this.settled = 0;
+      },
+      // New arrivals flash white, then take their game's colour.
+      frame(el, ms) {
+        const at = (t) => Math.round(colors.length * Math.min(1, Math.max(0, (t - 700) / 4800)));
+        const arrived = at(ms);
+        const settled = ms > 5700 ? colors.length : at(ms - 160);
+        if (settled < arrived) drawFigures(this.ctx, this.grid, Math.max(this.arrived, settled), arrived, () => "#fff");
+        drawFigures(this.ctx, this.grid, this.settled, settled, (i) => colors[i]);
+        this.arrived = arrived;
+        this.settled = settled;
+      },
+    });
+
+    slides.push({
+      name: "top-game", bg: INK, ink: INK, time: 6500, chrome: INK,
+      say: `Your top game was ${topGame.name}, with ${plural(topGame.kills, "kill")}, ${share}% of your year.`,
+      html: `
+        <div class="ball"></div>
+        <div class="col"><div class="inner">
+          ${fitLine("Your top game", 12, 0.5)}
+          <div class="name">${nameLines(topGame.name).map((line, i, all) => fitLine(line, all.length > 1 ? 18 : 34, 0.7 + i * 0.1)).join("")}</div>
+          <p class="late" style="--d:1.2s">${st.games.length === 1
+            ? (st.kills === 1 ? "Your only kill of the year happened here." : `All ${plural(st.kills, "kill")} of your year happened here.`)
+            : `${plural(topGame.kills, "kill")}, ${share}% of your year.`}</p>
+          ${st.games.length > 1 ? `<ol class="rank">${st.games.slice(0, 5).map((g, i) => `
+            <li class="late" style="--d:${1.5 + i * 0.12}s"><span><b>${esc(g.name)}</b><b>${g.kills.toLocaleString()}</b></span>
+            <i style="width:${(g.kills / topGame.kills) * 100}%;--d:${1.7 + i * 0.12}s"></i></li>`).join("")}</ol>` : ""}
+        </div></div>`,
+    });
+
+    if (st.months.filter(Boolean).length > 1) {
+      const most = st.months[st.topMonth];
+      slides.push({
+        name: "month", bg: "#22d3ee", ink: INK, time: 6500,
+        say: `${monthName(st.topMonth)} was your deadliest month, with ${plural(most, "kill")}.`,
+        html: `
+          <div class="col"><div class="inner">
+            ${fitLine(monthName(st.topMonth), 34, 0.3)}
+            ${fitLine("was your deadliest month", 12, 0.5)}
+            <div class="months">${st.months.map((n, i) => `
+              <div class="${i === st.topMonth ? "top-month" : ""}">
+                <i style="height:${n ? Math.max(4, (n / most) * 100) : 0}%;--d:${0.8 + i * 0.06}s"></i>${monthName(i, "narrow")}
+              </div>`).join("")}</div>
+            <p class="late" style="--d:1.8s">${plural(most, "kill")} in ${monthName(st.topMonth)} alone.</p>
+          </div></div>`,
+      });
+    }
+
+    const b = st.best;
+    slides.push({
+      name: "best", bg: INK, ink: "#fff", time: 6500,
+      say: `Your best session was a ${b.ratio.toFixed(2)} K/D in ${b.game} on ${showDate(b.date, false)}, with ${plural(b.kills, "kill")} and ${plural(b.deaths, "death")}.`,
+      html: `
+        <div class="col"><div class="inner">
+          ${fitLine("Your best session", 12, 0.3)}
+          <div class="sight">
+            ${ringsSvg("url(#sightFade)", "#ffffff66", "sightFade").replace('class="rings"', "")}
+            <div>${fitLine(b.ratio.toFixed(2), 28, 0.8)}<p class="late" style="--d:1.2s">K/D</p></div>
+          </div>
+          <p class="late" style="--d:1.5s">${plural(b.kills, "kill")} and ${plural(b.deaths, "death")} in ${esc(b.game)} on ${showDate(b.date, false)}</p>
+          ${b.notes ? `<p class="late" style="--d:1.9s;font-weight:400">Your note: ${esc(b.notes)}</p>` : ""}
+        </div></div>`,
+    });
+
+    const lead = st.kills - st.deaths;
+    const cut = st.kills / (st.kills + st.deaths);
+    slides.push({
+      name: "versus", bg: "#f43f5e", ink: INK, time: 6500,
+      say: `${plural(st.kills, "kill")} against ${plural(st.deaths, "death")}. Your K/D for the year was ${kd(st.kills, st.deaths)}.`,
+      html: `
+        <div class="split"><i></i></div>
+        <div class="col">
+          <div class="inner">${fitLine(killsText, 22, 0.3)}${fitLine(st.kills === 1 ? "kill" : "kills", 11, 0.4)}</div>
+          <div class="inner">
+            ${fitLine(kd(st.kills, st.deaths), 46, 0.9)}
+            <p class="late" style="--d:1.5s">Your K/D for the year. ${lead > 0
+              ? `That's ${lead.toLocaleString()} more ${lead === 1 ? "kill" : "kills"} than deaths.`
+              : lead === 0 ? "Dead even." : `${plural(-lead, "kill")} short of breaking even.`}</p>
+          </div>
+          <div class="inner">${fitLine(st.deaths.toLocaleString(), 22, 0.5)}${fitLine(st.deaths === 1 ? "death" : "deaths", 11, 0.6)}</div>
+        </div>`,
+      // The colours split the screen in proportion to kills and deaths.
+      frame(el, ms) {
+        const t = Math.min(1, Math.max(0, (ms - 600) / 1100));
+        el.querySelector(".split i").style.transform = `scaleY(${0.5 + (cut - 0.5) * (1 - (1 - t) ** 3)})`;
+      },
+    });
+
+    if (st.hours > 0) {
+      const total = showHours(st.hours);
+      const places = (total.split(/[.,]/)[1] ?? "").length;
+      const shown = st.timeGames.slice(0, 5);
+      const rest = st.timeGames.slice(5);
+      const rows = shown.map((g) => [g.name, g.hours]);
+      if (rest.length) rows.push([plural(rest.length, "other game"), rest.reduce((n, g) => n + g.hours, 0)]);
+      const most = Math.max(...rows.map(([, h]) => h));
+      const days = st.hours / 24;
+      slides.push({
+        name: "hours", bg: "#8b5cf6", ink: "#fff", time: 7000,
+        say: `You played for ${hoursText(st.hours)} in ${st.year}: ${st.timeGames.map((g) => `${g.name} ${hoursText(g.hours)}`).join(", ")}.`,
+        html: `
+          ${ringsSvg("#9a6ff8", "#9a6ff8")}
+          <div class="col"><div class="inner">
+            ${fitLine("You played for", 16, 0.3)}
+            <span class="fit${st.hours >= 1000 ? " comma" : ""}" data-max="46" data-fit="${total.replace(/\d/g, "0")}" style="--d:.45s" data-count>${total}</span>
+            ${fitLine(Math.round(st.hours * 100) === 100 ? "hour" : "hours", 24, 0.6)}
+            <p class="late" style="--d:1.2s">${st.timeGames.length === 1
+              ? `All of it in ${esc(st.timeGames[0].name)}.`
+              : `Across ${plural(st.timeGames.length, "game")}.`}${days >= 1 ? ` That's ${showHours(Math.round(days * 10) / 10)} ${Math.round(days * 10) === 10 ? "day" : "days"} of gaming.` : ""}</p>
+            ${rows.length > 1 ? `<ol class="rank">${rows.map(([name, h], i) => `
+              <li class="late" style="--d:${1.5 + i * 0.12}s"><span><b>${esc(name)}</b><b>${showHours(h)} h</b></span>
+              <i style="width:${(h / most) * 100}%;--d:${1.7 + i * 0.12}s"></i></li>`).join("")}</ol>` : ""}
+          </div></div>`,
+        frame(el, ms) {
+          const t = Math.min(1, Math.max(0, (ms - 450) / 1700));
+          const n = st.hours * (1 - (1 - t) ** 4);
+          el.querySelector("[data-count]").textContent = t === 1 ? total : n.toLocaleString(undefined, { minimumFractionDigits: places, maximumFractionDigits: places });
+        },
+      });
+    }
+
+    slides.push({
+      name: "finale", bg: "#a3e635", ink: INK, time: 1200,
+      say: `That was your ${st.year}. You can save this summary as an image, or play the recap again.`,
+      html: `${ringsSvg("#92d426", "#92d426")}<div class="col"><div class="inner"></div></div>`,
+      start(el) { el.querySelector(".inner").append(show.card = drawCard(st)); },
+    });
+
+    return slides;
+  }
+
+  // The summary card, drawn on a canvas so it can be saved as an image.
+  function drawCard(st) {
+    const { colors, per } = crowdColors(st, 3000);
+    const canvas = document.createElement("canvas");
+    canvas.width = 1080;
+    canvas.height = 1350;
+    const ctx = canvas.getContext("2d");
+    ctx.fillStyle = INK;
+    ctx.fillRect(0, 0, 1080, 1350);
+
+    const fade = ctx.createLinearGradient(640, 0, 1080, 420);
+    fade.addColorStop(0, "#22d3ee");
+    fade.addColorStop(1, "#a3e635");
+    ctx.strokeStyle = fade;
+    ctx.lineCap = "round";
+    for (const [r, w] of [[236, 28], [146, 17]]) {
+      for (let q = 0; q < 4; q++) {
+        ctx.lineWidth = w;
+        ctx.beginPath();
+        ctx.arc(1000, 40, r, (q + 0.16) * Math.PI / 2, (q + 0.84) * Math.PI / 2);
+        ctx.stroke();
+      }
+    }
+
+    // Picks the widest style of the display font that fits, then shrinks if it has to.
+    const poster = (text, x, y, size, room, color) => {
+      const font = (stretch, px) => `800 ${stretch} ${px}px ${POSTER}`;
+      const widths = ["extra-expanded", "expanded", "semi-expanded", "normal", "semi-condensed", "condensed", "extra-condensed", "ultra-condensed"];
+      const measure = (stretch) => { ctx.font = font(stretch, size); return ctx.measureText(text).width; };
+      const stretch = widths.find((s) => measure(s) <= room);
+      if (!stretch) ctx.font = font("ultra-condensed", size * room / measure("ultra-condensed"));
+      ctx.fillStyle = color;
+      ctx.fillText(text, x, y);
+    };
+    const label = (text, x, y, size = 34) => {
+      ctx.font = `600 ${size}px ${getComputedStyle(document.body).fontFamily}`;
+      ctx.fillStyle = "#b6c3d6";
+      ctx.fillText(text, x, y);
+    };
+
+    ctx.drawImage($("logo"), 72, 72, 120, 120);
+    poster(`${st.year} recap`, 216, 152, 58, 420, "#fff");
+    poster(st.kills.toLocaleString(), 68, 462, 270, 944, "#fff");
+    poster(st.kills === 1 ? "player taken out" : "players taken out", 72, 576, 64, 936, "#a3e635");
+    drawFigures(ctx, crowdGrid(colors.length, { x: 72, y: 622, w: 936, h: 276 }), 0, colors.length, (i) => colors[i]);
+
+    if (per > 1) label(`Each figure is ${per} players`, 72, 934, 24);
+
+    const topName = [...st.games[0].name];
+    const facts = [
+      ["K/D", kd(st.kills, st.deaths)],
+      ["Top game", topName.length > 22 ? `${topName.slice(0, 20).join("").trim()}...` : st.games[0].name],
+      ["Best session", `${st.best.ratio.toFixed(2)} K/D`],
+      ["Deadliest month", monthName(st.topMonth)],
+    ];
+    facts.forEach(([name, value], i) => {
+      const x = i % 2 ? 560 : 72;
+      const y = i < 2 ? 990 : 1166;
+      label(name, x, y);
+      poster(value, x, y + 70, 66, 448, "#fff");
+    });
+    if (st.hours > 0) label(`${hoursText(st.hours)} played${st.timeGames.length > 1 ? ` across ${plural(st.timeGames.length, "game")}` : ` in ${[...st.timeGames[0].name].length > 30 ? `${[...st.timeGames[0].name].slice(0, 28).join("").trim()}...` : st.timeGames[0].name}`}`, 72, 1302);
+    return canvas;
+  }
+
+  // ---------- Recap: player ----------
+
+  const POSTER = getComputedStyle(document.documentElement).getPropertyValue("--poster");
+
+  // Stretches or squeezes each big line to fill the column, then shrinks it if it still doesn't fit.
+  function fitLines(el) {
+    for (const line of el.querySelectorAll(".fit")) {
+      const column = line.closest(".sight div, .name, .inner");
+      const room = column.clientWidth;
+      const size = (line.closest(".col").clientWidth * line.dataset.max) / 100;
+      const text = line.textContent;
+      if (line.dataset.fit) line.textContent = line.dataset.fit;
+      const width = (stretch) => { line.style.fontStretch = `${stretch}%`; return line.offsetWidth; };
+      line.style.fontSize = `${size}px`;
+      let low = 50;
+      let high = 150;
+      const narrowest = width(low);
+      if (narrowest > room) line.style.fontSize = `${size * (room / narrowest) * 0.99}px`;
+      else if (width(high) > room) {
+        for (let i = 0; i < 7; i++) {
+          const mid = (low + high) / 2;
+          if (width(mid) > room) high = mid;
+          else low = mid;
+        }
+        width(low);
+      }
+      line.textContent = text;
+    }
+    // On short screens, such as a phone on its side, scale the whole slide down to fit.
+    const col = el.querySelector(".col");
+    col.style.height = col.style.bottom = col.style.transform = "";
+    const space = col.clientHeight;
+    const parts = [...col.children];
+    const needed = parts.reduce((sum, part) => sum + part.offsetHeight, (parts.length - 1) * 16);
+    if (needed > space) {
+      col.style.bottom = "auto";
+      col.style.height = `${needed}px`;
+      col.style.transform = `translateX(-50%) scale(${space / needed})`;
+    }
+  }
+
+  async function openRecap(year) {
+    try { await document.fonts.load(`800 40px ${POSTER}`); } catch {}
+    if (recap.open) return;
+    const slides = buildSlides(yearStats(year));
+    show = { year, slides, index: -1, el: null, ms: 0, last: performance.now(), paused: false, held: false };
+    $("recapSlides").innerHTML = "";
+    $("recapTicks").innerHTML = slides.map(() => "<i><b></b></i>").join("");
+    $("recapPause").hidden = calm.matches;
+    recap.showModal();
+    document.documentElement.classList.add("locked");
+    setPaused(false);
+    goSlide(0);
+    show.raf = requestAnimationFrame(playFrame);
+  }
+
+  function goSlide(index) {
+    if (index < 0 || index >= show.slides.length) return;
+    const slide = show.slides[index];
+    const el = document.createElement("div");
+    el.className = `slide ${slide.name}`;
+    el.style.setProperty("--slide-bg", slide.bg);
+    el.style.setProperty("--slide-ink", slide.ink);
+    el.innerHTML = slide.html;
+    const old = [...$("recapSlides").children];
+    $("recapSlides").append(el);
+    if (calm.matches) old.forEach((x) => x.remove());
+    else {
+      old.slice(0, -1).forEach((x) => x.remove());
+      el.addEventListener("animationend", (e) => { if (e.target === el) old.forEach((x) => x.remove()); });
+    }
+    Object.assign(show, { index, el, ms: 0 });
+    recap.style.setProperty("--ink", slide.chrome ?? slide.ink);
+    recap.classList.toggle("first", index === 0);
+    recap.classList.toggle("last", index === show.slides.length - 1);
+    $("recapSay").textContent = slide.say;
+    $("recapActions").hidden = index !== show.slides.length - 1;
+    $("recapSave").textContent = "Save image";
+    slide.start?.(el);
+    fitLines(el);
+    slide.layout?.(el);
+    slide.frame?.(el, calm.matches ? Infinity : 0);
+    drawTicks();
+  }
+
+  function drawTicks() {
+    const { index, ms, slides } = show;
+    [...$("recapTicks").children].forEach((tick, i) => {
+      const done = i < index ? 1 : i > index ? 0 : calm.matches ? 1 : Math.min(1, ms / slides[i].time);
+      tick.firstElementChild.style.transform = `scaleX(${done})`;
+    });
+  }
+
+  function playFrame(now) {
+    if (!show) return;
+    const step = Math.min(100, now - show.last);
+    show.last = now;
+    if (!calm.matches && !show.paused && !show.held) {
+      show.ms += step;
+      const slide = show.slides[show.index];
+      slide.frame?.(show.el, show.ms);
+      drawTicks();
+      if (show.ms >= slide.time) goSlide(show.index + 1);
+    }
+    show.raf = requestAnimationFrame(playFrame);
+  }
+
+  function setPaused(paused) {
+    show.paused = paused;
+    recap.classList.toggle("paused", paused);
+    $("recapPause").setAttribute("aria-label", paused ? "Play" : "Pause");
+    $("recapPause").innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${paused ? "M7 5l12 7-12 7z" : "M8 5v14M16 5v14"}"/></svg>`;
+  }
+
+  function moveSlide(by) {
+    if (show.paused) setPaused(false);
+    goSlide(show.index + by);
+  }
+
+  // Tap to move, or press and hold to freeze the slide.
+  for (const [id, by] of [["recapBack", -1], ["recapNext", 1]]) {
+    let pressedAt = 0;
+    const hold = (on) => { if (show) { show.held = on; recap.classList.toggle("paused", on || show.paused); } };
+    $(id).addEventListener("pointerdown", () => { pressedAt = performance.now(); hold(true); });
+    for (const type of ["pointerup", "pointercancel", "pointerleave"]) $(id).addEventListener(type, () => hold(false));
+    $(id).addEventListener("contextmenu", (e) => e.preventDefault());
+    $(id).addEventListener("click", (e) => { if (e.detail === 0 || performance.now() - pressedAt < 350) moveSlide(by); });
+  }
+
+  recap.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") moveSlide(1);
+    if (e.key === "ArrowLeft") moveSlide(-1);
+  });
+  $("recapPause").addEventListener("click", () => setPaused(!show.paused));
+  $("recapClose").addEventListener("click", () => recap.close());
+  $("recapReplay").addEventListener("click", () => { $("recapNext").focus(); goSlide(0); });
+  $("recapSave").addEventListener("click", () => {
+    const { card, year } = show;
+    card.toBlob((blob) => {
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = `${year}-recap.png`;
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 10000);
+      $("recapSave").textContent = "Image saved";
+    });
+  });
+  recap.addEventListener("close", () => {
+    cancelAnimationFrame(show.raf);
+    show = null;
+    $("recapSlides").innerHTML = "";
+    document.documentElement.classList.remove("locked");
+  });
+  window.addEventListener("resize", () => {
+    if (!show) return;
+    const slide = show.slides[show.index];
+    fitLines(show.el);
+    slide.layout?.(show.el);
+    slide.frame?.(show.el, calm.matches ? Infinity : show.ms);
+  });
+
+  // ---------- Clicks ----------
+
+  $("addGame").addEventListener("click", () => {
+    openDialog({ title: "Add game", body: nameField(), action: "Add game", onSubmit: (f) => addGame(f.name.value.trim()) });
+  });
+
+  document.addEventListener("click", (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    const el = e.target.closest("[data-recap], [data-home], [data-open], [data-rename], [data-delete-game], [data-edit], [data-delete], [data-page], [data-player], [data-copy], [data-sign-in], [data-sign-out], [data-edit-profile], [data-add-friend], [data-accept], [data-decline], [data-cancel-request], [data-remove-friend]");
+    if (!el) return;
+    e.preventDefault();
+    const data = el.dataset;
+    if (socialClick(data)) return;
+    if ("recap" in data) return openRecap(recapYear);
+    if ("home" in data) return go(null);
+    if ("open" in data) return go(data.open);
+    const game = findGame(openId);
+    if ("rename" in data) return renameGame(game);
+    if ("deleteGame" in data) return deleteGame(game);
+    const session = game.sessions.find((s) => s.id === (data.edit || data.delete));
+    if ("edit" in data) editSession(game, session);
+    else deleteSession(game, session);
+  });
+
+  // Keep two open tabs in step, so one doesn't overwrite the other.
+  window.addEventListener("storage", (e) => {
+    if (e.key === CURSOR_KEY) return loadCursor();
+    if (e.key !== STORAGE_KEY) return;
+    dialog.close();
+    recap.close();
+    load();
+    render();
+  });
+
+  // ---------- Start ----------
+
+  load();
+  loadCursor();
+  const start = readHash();
+  openId = start.game ?? null;
+  page = start.page ?? null;
+  playerId = start.playerId ?? null;
+  resetDate();
+  render();
+  // Signed in before? Load friends straight away, so new requests show on the Friends button.
+  try { if (localStorage.getItem(SIGNED_IN_KEY)) startSocial(); } catch {}
+})();
+</script>
+</body>
+</html>
